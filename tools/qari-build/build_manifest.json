@@ -1,0 +1,922 @@
+{
+ "description": "Pinned, verifiable inputs for building the Qari-OCR 0.4.0 and Qwen3-VL-4B benchmark models from official weights. Every file is checked by SHA-256 (large files) or by its git blob SHA-1 (small files) before use. Metadata recorded 2026-11-26 from the Hugging Face and GitHub APIs.",
+ "base": {
+  "repo": "Qwen/Qwen3-VL-4B-Instruct",
+  "commit": "ebb281ec70b05090aa6165b016eac8ec08e71b17",
+  "license": "Apache-2.0",
+  "files": [
+   {
+    "name": "README.md",
+    "size": 7133,
+    "git_blob_sha1": "542417095b66d3fc13be22bbf6722928787b8ef4"
+   },
+   {
+    "name": "chat_template.json",
+    "size": 5502,
+    "git_blob_sha1": "e49e75bdda104c8de941eb20e0b3765184fb27bc"
+   },
+   {
+    "name": "config.json",
+    "size": 1505,
+    "git_blob_sha1": "22be8bb79043d39840ca5e70d7a2dab80311602c"
+   },
+   {
+    "name": "generation_config.json",
+    "size": 269,
+    "git_blob_sha1": "e116347d7ef42621c7a5957f82c015c38d939c1f"
+   },
+   {
+    "name": "merges.txt",
+    "size": 1671839,
+    "git_blob_sha1": "20024bfe7c83998e9aeaf98a0cd6a2ce6306c2f0"
+   },
+   {
+    "name": "model-00001-of-00002.safetensors",
+    "size": 4967229296,
+    "sha256": "30a01a0556622645a3cce87b655bbbbbc1f170c196099f1b666c93202c3339a9"
+   },
+   {
+    "name": "model-00002-of-00002.safetensors",
+    "size": 3908490048,
+    "sha256": "046296a2a387efb43b0c997d5833c789604d168834f6e0d3064bf7bb13d002a6"
+   },
+   {
+    "name": "model.safetensors.index.json",
+    "size": 64742,
+    "git_blob_sha1": "3b52de97496e2f4501dfa92a87642f60db3e22a1"
+   },
+   {
+    "name": "preprocessor_config.json",
+    "size": 390,
+    "git_blob_sha1": "2ea84a437d448ff71b08df68fdd949d5cc4ebb64"
+   },
+   {
+    "name": "tokenizer.json",
+    "size": 7032403,
+    "git_blob_sha1": "c6cc1014128b19d1fc46b1d30a23e3b1d35db421"
+   },
+   {
+    "name": "tokenizer_config.json",
+    "size": 10868,
+    "git_blob_sha1": "d3d3763207692c78780f4bf42d4dadf49a5c8012"
+   },
+   {
+    "name": "video_preprocessor_config.json",
+    "size": 385,
+    "git_blob_sha1": "3ba673a5ad7d4d13f54155ecd38b2a94a6dac8fe"
+   },
+   {
+    "name": "vocab.json",
+    "size": 2776833,
+    "git_blob_sha1": "4783fe10ac3adce15ac8f358ef5462739852c569"
+   }
+  ]
+ },
+ "adapter": {
+  "repo": "NAMAA-Space/Qari-OCR-0.4.0-VL-4B-Instruct",
+  "commit": "aa65b4a46336c6cc608e7da5a015f8e71472a68b",
+  "license": "Apache-2.0",
+  "files": [
+   {
+    "name": "README.md",
+    "size": 2757,
+    "git_blob_sha1": "ef0a2fe64b2d4362f54c9670fadb0e630cd69a1e"
+   },
+   {
+    "name": "adapter_config.json",
+    "size": 1500,
+    "git_blob_sha1": "18cc520851312e4fab670c5b782f5d8bf639c782"
+   },
+   {
+    "name": "adapter_model.safetensors",
+    "size": 314674760,
+    "sha256": "892c3601aa35042367f3d58fbb616b7c63fd6d47e56af8c33cfa9e96c8b2e99a"
+   }
+  ],
+  "not_downloaded": {
+   "training_args.bin": "Python pickle (can execute code when loaded); not needed for inference",
+   "tokenizer.json, chat_template.jinja, merges.txt, ...": "the official base tokenizer and chat template are used for both models so both arms are prompted identically"
+  }
+ },
+ "declared_base": {
+  "repo": "unsloth/Qwen3-VL-4B-Instruct",
+  "commit": "252d592b59b0233b226875a44ac135cfa1d3f755",
+  "note": "adapter_config.json names this repo as the base. Its weight shards have the same SHA-256 as the official Qwen release, so merging into the official files is exactly the training base.",
+  "weights_identical_to_official": true,
+  "files": [
+   {
+    "name": "model-00001-of-00002.safetensors",
+    "sha256": "30a01a0556622645a3cce87b655bbbbbc1f170c196099f1b666c93202c3339a9"
+   },
+   {
+    "name": "model-00002-of-00002.safetensors",
+    "sha256": "046296a2a387efb43b0c997d5833c789604d168834f6e0d3064bf7bb13d002a6"
+   }
+  ]
+ },
+ "llama_cpp": {
+  "tag": "b12776",
+  "commit": "e38ea719bd29defbd8e5d11b5e1d799572cea45a",
+  "license": "MIT",
+  "raw_base": "https://raw.githubusercontent.com/ggml-org/llama.cpp/e38ea719bd29defbd8e5d11b5e1d799572cea45a/",
+  "files": [
+   {
+    "path": "LICENSE",
+    "git_blob_sha1": "e7dca554bcb802f98408383a864404e3aa4eacca",
+    "size": 1078
+   },
+   {
+    "path": "conversion/__init__.py",
+    "git_blob_sha1": "6796820109a938b017e39bd0eff560028093801b",
+    "size": 20441
+   },
+   {
+    "path": "conversion/afmoe.py",
+    "git_blob_sha1": "844925dca7be44a648c6011f4ef60e4f6ea0d612",
+    "size": 3229
+   },
+   {
+    "path": "conversion/arctic.py",
+    "git_blob_sha1": "843e24a7b9edcb0a981af546cdca426d78688052",
+    "size": 6867
+   },
+   {
+    "path": "conversion/baichuan.py",
+    "git_blob_sha1": "769bdd56780ebf3828ef7c7e35acb0d04fdcd5ef",
+    "size": 2550
+   },
+   {
+    "path": "conversion/bailingmoe.py",
+    "git_blob_sha1": "18fe8a2b700605c99dad67683e9e0f8130e0e2e1",
+    "size": 10125
+   },
+   {
+    "path": "conversion/bailingmoe3.py",
+    "git_blob_sha1": "36b931564927f4eff5354bbe61d9c8341718f00b",
+    "size": 14059
+   },
+   {
+    "path": "conversion/base.py",
+    "git_blob_sha1": "f55d8560077d73cd38a91647ceeaab25ee3dee27",
+    "size": 184840
+   },
+   {
+    "path": "conversion/beam.py",
+    "git_blob_sha1": "66b28d8f677c49a8a4fe0dcc3a871523308dfcae",
+    "size": 7025
+   },
+   {
+    "path": "conversion/bert.py",
+    "git_blob_sha1": "150b2667cc6629c4cd107ca059a55eacfdef1026",
+    "size": 32696
+   },
+   {
+    "path": "conversion/bitnet.py",
+    "git_blob_sha1": "82bcadaf9a69839662e72efcc00d7a52a64c835d",
+    "size": 1883
+   },
+   {
+    "path": "conversion/bloom.py",
+    "git_blob_sha1": "9654cd4a0f51b50e561555c81e371aaa508a277c",
+    "size": 2983
+   },
+   {
+    "path": "conversion/chameleon.py",
+    "git_blob_sha1": "8f2065df6634367853236fda5b3e3b3b96160fb1",
+    "size": 2436
+   },
+   {
+    "path": "conversion/chatglm.py",
+    "git_blob_sha1": "fb10393cbdcdd4a2886e7f42d3e0a856b831643e",
+    "size": 7953
+   },
+   {
+    "path": "conversion/chatterbox.py",
+    "git_blob_sha1": "d438228e5acbdd80026efb11a1037d8e1e1480e4",
+    "size": 22874
+   },
+   {
+    "path": "conversion/clef.py",
+    "git_blob_sha1": "b793d92c8d329c893bc5977d7000a768fc748872",
+    "size": 6639
+   },
+   {
+    "path": "conversion/clover.py",
+    "git_blob_sha1": "d757b64ede6bf5d2ab38a14df2f92edf19845d89",
+    "size": 1471
+   },
+   {
+    "path": "conversion/codeshell.py",
+    "git_blob_sha1": "1c7f1129b549ed2511ae1640b3204454ad5c568d",
+    "size": 1020
+   },
+   {
+    "path": "conversion/cogvlm.py",
+    "git_blob_sha1": "13c314441bfaa2663ade2c279367aa64f4f8fe63",
+    "size": 1085
+   },
+   {
+    "path": "conversion/command_r.py",
+    "git_blob_sha1": "0db6eb68afc8bf3a3c52fe35ca0a82f120de6969",
+    "size": 9482
+   },
+   {
+    "path": "conversion/dbrx.py",
+    "git_blob_sha1": "d37ce83e784577082d93ba82398dd101bd0edca1",
+    "size": 3689
+   },
+   {
+    "path": "conversion/deci.py",
+    "git_blob_sha1": "2ccaa92a98efe28131ff95a44f47358a604b8628",
+    "size": 9382
+   },
+   {
+    "path": "conversion/deepseek.py",
+    "git_blob_sha1": "733a5e5f9a2cf9f9d16493bdccdec7c8f202f71e",
+    "size": 51610
+   },
+   {
+    "path": "conversion/deepseek41.py",
+    "git_blob_sha1": "9a03b9912460610056bab5e70da35c6f246a1845",
+    "size": 25312
+   },
+   {
+    "path": "conversion/domynedge.py",
+    "git_blob_sha1": "df07add83cbf31f176634b46f87f52773c6ca420",
+    "size": 2731
+   },
+   {
+    "path": "conversion/dots1.py",
+    "git_blob_sha1": "ffa3b6db4459cb1370fdbe692fa887190ec968f5",
+    "size": 1202
+   },
+   {
+    "path": "conversion/dots3.py",
+    "git_blob_sha1": "e34793e58bafb526a53a459b89d31573d3d24e60",
+    "size": 16920
+   },
+   {
+    "path": "conversion/dotsocr.py",
+    "git_blob_sha1": "ace6aa9a13d5de8e50d8c5b28ca7c2573300b62c",
+    "size": 2142
+   },
+   {
+    "path": "conversion/drama3.py",
+    "git_blob_sha1": "9b490900a44dbe676aa37742701b4540666ebee3",
+    "size": 21673
+   },
+   {
+    "path": "conversion/dream.py",
+    "git_blob_sha1": "46c245eeea9921a9588c43d52ec2b4602f0cdc1f",
+    "size": 2870
+   },
+   {
+    "path": "conversion/ernie.py",
+    "git_blob_sha1": "3c4226a2598af81188e5f6f6b549ecc9885ce7b1",
+    "size": 8835
+   },
+   {
+    "path": "conversion/exaone.py",
+    "git_blob_sha1": "0919d2ffafe8a04df86ca62f46213cab02b79be0",
+    "size": 15303
+   },
+   {
+    "path": "conversion/falcon.py",
+    "git_blob_sha1": "2c55511a09b428ee8a71db5023823c3890f906dc",
+    "size": 2749
+   },
+   {
+    "path": "conversion/falcon_h1.py",
+    "git_blob_sha1": "6686f7001c7a2dbe0779e73f00c2129e2c750667",
+    "size": 5506
+   },
+   {
+    "path": "conversion/fish_s2.py",
+    "git_blob_sha1": "563b52b126afaef7baee6f1bcfdacad207d4a8f7",
+    "size": 6381
+   },
+   {
+    "path": "conversion/flint.py",
+    "git_blob_sha1": "a69314a9bcc8be78968b0d73a184d4a869dc638a",
+    "size": 1581
+   },
+   {
+    "path": "conversion/gemma.py",
+    "git_blob_sha1": "ab2d90610d609e4b90a2d5223423d08c562ac4ee",
+    "size": 58042
+   },
+   {
+    "path": "conversion/glm.py",
+    "git_blob_sha1": "4aa2288dea73b9355eaa33a1008d0cee9b859ba4",
+    "size": 27309
+   },
+   {
+    "path": "conversion/gpt2.py",
+    "git_blob_sha1": "06dff9e4c7f6a8cdd2715ee85bde78b7b1ef9e0b",
+    "size": 3319
+   },
+   {
+    "path": "conversion/gpt_oss.py",
+    "git_blob_sha1": "c4cae961139950ee76707ac53571ad795422a53b",
+    "size": 6408
+   },
+   {
+    "path": "conversion/gptneox.py",
+    "git_blob_sha1": "0b0e91c4f516c97f41563f0810ac1e61dc98f71d",
+    "size": 2949
+   },
+   {
+    "path": "conversion/granite.py",
+    "git_blob_sha1": "66b03ceca52c621e1ebfe8e62865dbc2aa2dcf0d",
+    "size": 40961
+   },
+   {
+    "path": "conversion/grok.py",
+    "git_blob_sha1": "b966361d299d1ee017fb9314500241e55eef76c2",
+    "size": 5204
+   },
+   {
+    "path": "conversion/grovemoe.py",
+    "git_blob_sha1": "f418f18ac407854607134cee9f5e90d666805b5f",
+    "size": 4864
+   },
+   {
+    "path": "conversion/h2o_lightning.py",
+    "git_blob_sha1": "764da4b970dc81f0e1b358ebd7cf3b650b4d262e",
+    "size": 4586
+   },
+   {
+    "path": "conversion/higgs_audio.py",
+    "git_blob_sha1": "9e4d8b2b89eef3530510b5a76f511023fe8e3f12",
+    "size": 2808
+   },
+   {
+    "path": "conversion/hrm_text.py",
+    "git_blob_sha1": "3684fe912a15aac73e617fb51e0903e74b3cc711",
+    "size": 3802
+   },
+   {
+    "path": "conversion/hunyuan.py",
+    "git_blob_sha1": "2088953c1aa1a2b215a4dae3663797604f1d4538",
+    "size": 22493
+   },
+   {
+    "path": "conversion/hy_v4.py",
+    "git_blob_sha1": "358e21fe59ae1448f48e7f1d89f936a7a7b1dd9c",
+    "size": 11833
+   },
+   {
+    "path": "conversion/hy_v4_flash.py",
+    "git_blob_sha1": "309b61b64e68934db87410a34b240ddb7509cd72",
+    "size": 33068
+   },
+   {
+    "path": "conversion/inkling2.py",
+    "git_blob_sha1": "3b4b140e37ffa104f79e5d3486e40b01414bfbb5",
+    "size": 31882
+   },
+   {
+    "path": "conversion/internlm.py",
+    "git_blob_sha1": "b1c7bddd39d15b0ee30df40a829648f8238b894a",
+    "size": 10988
+   },
+   {
+    "path": "conversion/internvl.py",
+    "git_blob_sha1": "799e23f5f58a5ea580e3d34b148b2b0dc9d7c28b",
+    "size": 4523
+   },
+   {
+    "path": "conversion/jais.py",
+    "git_blob_sha1": "f3f96c3efd6551e95ace72e1a6a7de3644aa40fe",
+    "size": 4180
+   },
+   {
+    "path": "conversion/jamba.py",
+    "git_blob_sha1": "a2e642cb0168f287fdfc5e82997d778aacbaf297",
+    "size": 5055
+   },
+   {
+    "path": "conversion/januspro.py",
+    "git_blob_sha1": "0f71ab3cd66b94acdb0f06c63fe61ed14ef3c953",
+    "size": 4390
+   },
+   {
+    "path": "conversion/k2_horizon.py",
+    "git_blob_sha1": "8122005f5153de40e5a66620a3962e7056d006bd",
+    "size": 4966
+   },
+   {
+    "path": "conversion/kimi_k3.py",
+    "git_blob_sha1": "6ea151f72d8f752842f9a00b1906fcb890c23948",
+    "size": 18065
+   },
+   {
+    "path": "conversion/kimi_linear.py",
+    "git_blob_sha1": "c205003a5958523f5e9719a5efe202c644e02446",
+    "size": 11647
+   },
+   {
+    "path": "conversion/kimivl.py",
+    "git_blob_sha1": "8234ac0271d44a2a6e356ce5a8fddb5356b2f6fd",
+    "size": 8869
+   },
+   {
+    "path": "conversion/kokoro.py",
+    "git_blob_sha1": "945eccdaa27107baa50d78cce9f5802bd41ef1ca",
+    "size": 19471
+   },
+   {
+    "path": "conversion/kolibri1.py",
+    "git_blob_sha1": "845501f4ef383fddb4b9faddd1662eea35627032",
+    "size": 1023
+   },
+   {
+    "path": "conversion/laguna.py",
+    "git_blob_sha1": "29e0b3d6b318b73aa7f5c608103b9e3a90ddd271",
+    "size": 10564
+   },
+   {
+    "path": "conversion/lev.py",
+    "git_blob_sha1": "5c319ec25fb3e8b88fb642bc0ad58108211083f6",
+    "size": 14148
+   },
+   {
+    "path": "conversion/lfm2.py",
+    "git_blob_sha1": "61b7a0b2b9f0ea8691a668549828feb353391ea3",
+    "size": 24228
+   },
+   {
+    "path": "conversion/lfm3.py",
+    "git_blob_sha1": "38fbb5a31a9ebe9ef9f927be1285e31ca4ac633d",
+    "size": 32245
+   },
+   {
+    "path": "conversion/lighton_ocr.py",
+    "git_blob_sha1": "8686fe5c9186887e7472f69d9904b7358dd83bc3",
+    "size": 933
+   },
+   {
+    "path": "conversion/limite.py",
+    "git_blob_sha1": "7d413302b8c4b4a11e603c809ba06fa98965b08f",
+    "size": 8673
+   },
+   {
+    "path": "conversion/llada.py",
+    "git_blob_sha1": "7f91536e13e047cb6a1646f15a6c6871ff67747a",
+    "size": 7090
+   },
+   {
+    "path": "conversion/llama.py",
+    "git_blob_sha1": "b04f54d41912aae2fa80fa76e54325bc9e9a78b6",
+    "size": 21299
+   },
+   {
+    "path": "conversion/llama4.py",
+    "git_blob_sha1": "280e309dd5a14ee4fc19f870525a6b19b986e338",
+    "size": 1713
+   },
+   {
+    "path": "conversion/llava.py",
+    "git_blob_sha1": "e193f0b95da425ee69e66d6b224e7c41309fcb94",
+    "size": 7168
+   },
+   {
+    "path": "conversion/magevl.py",
+    "git_blob_sha1": "910aeecf160d2c04eeeda44df16ce03a2225cda6",
+    "size": 3262
+   },
+   {
+    "path": "conversion/maincoder.py",
+    "git_blob_sha1": "2e291b8a96187b647b5547cde425e4209d70b561",
+    "size": 453
+   },
+   {
+    "path": "conversion/mamba.py",
+    "git_blob_sha1": "8a2a4637529a4f8140836ab089654684f85f96c9",
+    "size": 9739
+   },
+   {
+    "path": "conversion/maple.py",
+    "git_blob_sha1": "fb0e87804d53f5ff027921dadc94ab4973268ce0",
+    "size": 3588
+   },
+   {
+    "path": "conversion/mellum.py",
+    "git_blob_sha1": "9dc2192f377896a72cb5b599d32123d09065ecdf",
+    "size": 5993
+   },
+   {
+    "path": "conversion/metis.py",
+    "git_blob_sha1": "a073ed4df0a9c79b827e10b2a143600f5d2b9d16",
+    "size": 11201
+   },
+   {
+    "path": "conversion/mimo.py",
+    "git_blob_sha1": "982594e858cfa6a9ec44f1ad485eb54cf58bb2a1",
+    "size": 23497
+   },
+   {
+    "path": "conversion/minicpm.py",
+    "git_blob_sha1": "2b239437cd8eae28eae5c8aac4c93c2fbd98f6c4",
+    "size": 13509
+   },
+   {
+    "path": "conversion/minimax.py",
+    "git_blob_sha1": "c9f512f5fa6fc392667cbc95c9dd8542338a540e",
+    "size": 14511
+   },
+   {
+    "path": "conversion/minimax_music3.py",
+    "git_blob_sha1": "2fbba8fab4a82276ae4f904d454819aa8c74b746",
+    "size": 13405
+   },
+   {
+    "path": "conversion/mistral.py",
+    "git_blob_sha1": "b2b5b255786aad0f7a8637e2df03de0201cac6da",
+    "size": 9387
+   },
+   {
+    "path": "conversion/mistral3.py",
+    "git_blob_sha1": "6c771b26f3ba80717faaced8c6ed78f4ae678884",
+    "size": 4191
+   },
+   {
+    "path": "conversion/mistral4.py",
+    "git_blob_sha1": "dea6b3ecb9b2071b6accf934894042f0327cb0b0",
+    "size": 10491
+   },
+   {
+    "path": "conversion/moshi.py",
+    "git_blob_sha1": "028319385a1cffb813f49257e8c85e565bca181b",
+    "size": 19584
+   },
+   {
+    "path": "conversion/mpt.py",
+    "git_blob_sha1": "d5d849ff35a6fd05296e3b55ba3bc3bf5dc057ed",
+    "size": 2098
+   },
+   {
+    "path": "conversion/muse_glimmer.py",
+    "git_blob_sha1": "f00b3e6b582350217aa1897b4810f13a6d1c3ac5",
+    "size": 8090
+   },
+   {
+    "path": "conversion/muse_spark.py",
+    "git_blob_sha1": "5378b43aca211a091d55d8bf368e2a6527c3527f",
+    "size": 9860
+   },
+   {
+    "path": "conversion/nanbeige.py",
+    "git_blob_sha1": "a5b269a7a2a76a5ccaf4c6eac7c9201a1f215578",
+    "size": 837
+   },
+   {
+    "path": "conversion/nemotron.py",
+    "git_blob_sha1": "76aa357ab952b5661931dd7a66814d44040fb600",
+    "size": 50471
+   },
+   {
+    "path": "conversion/olmo.py",
+    "git_blob_sha1": "e6faa1975864870b2be71ec2eae9e9c43e15b6fb",
+    "size": 4521
+   },
+   {
+    "path": "conversion/openelm.py",
+    "git_blob_sha1": "8863378bbfaad776d235f56a3a3af3913b3d6a12",
+    "size": 3724
+   },
+   {
+    "path": "conversion/orion.py",
+    "git_blob_sha1": "3e4c633c18698590c73f97beab48839d3e1172ba",
+    "size": 1718
+   },
+   {
+    "path": "conversion/pangu.py",
+    "git_blob_sha1": "74c76532b5a6b1beb69e58b9b93daa5cf64eb91a",
+    "size": 1841
+   },
+   {
+    "path": "conversion/phi.py",
+    "git_blob_sha1": "7d2532067bb0f2053ddc4a31cf493fa9318ad6c8",
+    "size": 18221
+   },
+   {
+    "path": "conversion/pixtral.py",
+    "git_blob_sha1": "acd9ce1cf702e8c8d7c6e8e9556b7d737ca7ed52",
+    "size": 1408
+   },
+   {
+    "path": "conversion/plamo.py",
+    "git_blob_sha1": "a843e059a11ff2db0c89c1375bd2960e3c908d90",
+    "size": 9538
+   },
+   {
+    "path": "conversion/plm.py",
+    "git_blob_sha1": "bca0147e63008dead3f62de80b12a9efa3a83b63",
+    "size": 835
+   },
+   {
+    "path": "conversion/pockettts.py",
+    "git_blob_sha1": "4a3d980cd34e0070f6159bef42cf913a88ae3a1e",
+    "size": 26723
+   },
+   {
+    "path": "conversion/pplx_decider.py",
+    "git_blob_sha1": "6507d29faecb79376f4e0eea5ab2899130e6ad3c",
+    "size": 4825
+   },
+   {
+    "path": "conversion/qwen.py",
+    "git_blob_sha1": "376535460a2cd860747aac42b601633a011c5094",
+    "size": 55922
+   },
+   {
+    "path": "conversion/qwen3tts.py",
+    "git_blob_sha1": "1ea14692bc4cdba2bfc2545ff1a65db1372827be",
+    "size": 30757
+   },
+   {
+    "path": "conversion/qwen3vl.py",
+    "git_blob_sha1": "dd6e0175c0a53360e3e825613a8520e82b1fb00c",
+    "size": 18778
+   },
+   {
+    "path": "conversion/qwen4exp.py",
+    "git_blob_sha1": "fe49cc03d5f3a40d9391520217a1e6fa69ddd757",
+    "size": 12233
+   },
+   {
+    "path": "conversion/qwenvl.py",
+    "git_blob_sha1": "579a86a99f57f610d5ce7e5bc302020dba8222d7",
+    "size": 9152
+   },
+   {
+    "path": "conversion/raon1_mini.py",
+    "git_blob_sha1": "6a195766b84cfa9d6d47433d020433d0b8280c31",
+    "size": 11910
+   },
+   {
+    "path": "conversion/refact.py",
+    "git_blob_sha1": "d6361512f716b537e652741a36981fe2bb02bc27",
+    "size": 3274
+   },
+   {
+    "path": "conversion/ricursive.py",
+    "git_blob_sha1": "13cb77367ed4a2513096aaaf1fbd85278e65b487",
+    "size": 4918
+   },
+   {
+    "path": "conversion/rwkv.py",
+    "git_blob_sha1": "e6fa84264efd433e81dd3b3697e5b0b9039a7989",
+    "size": 14442
+   },
+   {
+    "path": "conversion/sarashina2.py",
+    "git_blob_sha1": "fdb3e78da66a96c7926b3972805b15878e9c9e13",
+    "size": 1074
+   },
+   {
+    "path": "conversion/sensenova_u1.py",
+    "git_blob_sha1": "bde5f9d9b38811792528c49b682a0808e3f19eae",
+    "size": 5554
+   },
+   {
+    "path": "conversion/smallthinker.py",
+    "git_blob_sha1": "73d07b51a341324782039752463877341b9986a7",
+    "size": 3517
+   },
+   {
+    "path": "conversion/smolvlm.py",
+    "git_blob_sha1": "0cccb8f6f97b3409f2f47f5c7b058c8242140925",
+    "size": 2153
+   },
+   {
+    "path": "conversion/soprano.py",
+    "git_blob_sha1": "cf4c959c6ba00048b50acfe39c3ca3b7c081acb0",
+    "size": 5059
+   },
+   {
+    "path": "conversion/spark2_5.py",
+    "git_blob_sha1": "44a0bd262e6a53f559445ac925c278042ba0f900",
+    "size": 2876
+   },
+   {
+    "path": "conversion/stablelm.py",
+    "git_blob_sha1": "ac3a1ca9e1f1f91ec70703896c4669b87917181d",
+    "size": 4024
+   },
+   {
+    "path": "conversion/starcoder.py",
+    "git_blob_sha1": "4a726ac36ad9c2e9b74d5661580912dc86c30bc8",
+    "size": 982
+   },
+   {
+    "path": "conversion/step3.py",
+    "git_blob_sha1": "93eb3134e09e578e66a59d720282014a8300dba6",
+    "size": 16724
+   },
+   {
+    "path": "conversion/t5.py",
+    "git_blob_sha1": "e42525794098d2fb6b34d821b74073ff7e781ebe",
+    "size": 14267
+   },
+   {
+    "path": "conversion/talkie.py",
+    "git_blob_sha1": "31445243de8bf45c2c1a0537fc501de7eaddd32e",
+    "size": 2138
+   },
+   {
+    "path": "conversion/tiny_voca.py",
+    "git_blob_sha1": "6bfa5490732d01b564f3ad759973d5f665ab3ebf",
+    "size": 21651
+   },
+   {
+    "path": "conversion/ultravox.py",
+    "git_blob_sha1": "4a246daa1466207ee1384040396467c3f1629a5f",
+    "size": 11293
+   },
+   {
+    "path": "conversion/vibevoice_asr.py",
+    "git_blob_sha1": "f160c0e0198544e3f58e0716cfe07a6fcb8120a2",
+    "size": 7177
+   },
+   {
+    "path": "conversion/vllm_d3.py",
+    "git_blob_sha1": "1e4595fa96a2812ace031ce12ba22eaf9fba4f59",
+    "size": 2345
+   },
+   {
+    "path": "conversion/vllm_decision2.py",
+    "git_blob_sha1": "3e7085f14e50da27b55327f95d48ffbe702bc6f4",
+    "size": 5044
+   },
+   {
+    "path": "conversion/voxcpm.py",
+    "git_blob_sha1": "8fc855830c40f3f68abce31b06ee716b437ec02c",
+    "size": 15528
+   },
+   {
+    "path": "conversion/wavtokenizer.py",
+    "git_blob_sha1": "c9a4b505da93900a72d6503fec09d732a2c57d9e",
+    "size": 1772
+   },
+   {
+    "path": "conversion/xing.py",
+    "git_blob_sha1": "5ee4670505ef755321695836573cc53584238aea",
+    "size": 5765
+   },
+   {
+    "path": "conversion/xverse.py",
+    "git_blob_sha1": "27fcff9d37a96310fcb6d9218e2c6549b6bdab64",
+    "size": 3766
+   },
+   {
+    "path": "conversion/youtuvl.py",
+    "git_blob_sha1": "e9726107721533a90d8b236c98d61e7393094aff",
+    "size": 2931
+   },
+   {
+    "path": "conversion/yue2.py",
+    "git_blob_sha1": "2242af8ebf60c5a40f609d3abe8bb7a3d038b179",
+    "size": 11174
+   },
+   {
+    "path": "conversion/zaya1.py",
+    "git_blob_sha1": "803fc908ae5b4cbe150570d88a0c701ec8d89393",
+    "size": 6772
+   },
+   {
+    "path": "conversion/zonos3.py",
+    "git_blob_sha1": "bf1c7a62577a9d9327005562c8becb3291b03c85",
+    "size": 31102
+   },
+   {
+    "path": "convert_hf_to_gguf.py",
+    "git_blob_sha1": "11fa4a353cd8eedd92156f487ed409c06b5810e6",
+    "size": 15178
+   },
+   {
+    "path": "gguf-py/gguf/__init__.py",
+    "git_blob_sha1": "243defc4c1ca42d3713017d8902592f54ac849cd",
+    "size": 219
+   },
+   {
+    "path": "gguf-py/gguf/constants.py",
+    "git_blob_sha1": "15163565d2a4d2269cc0f46f73dab0b7655b1989",
+    "size": 314401
+   },
+   {
+    "path": "gguf-py/gguf/gguf.py",
+    "git_blob_sha1": "651a81eb828248728f854c85c1a437b52892f275",
+    "size": 478
+   },
+   {
+    "path": "gguf-py/gguf/gguf_reader.py",
+    "git_blob_sha1": "d8b07ef018706f6b1cd3f9f767e0ef319d066009",
+    "size": 16481
+   },
+   {
+    "path": "gguf-py/gguf/gguf_writer.py",
+    "git_blob_sha1": "28b481e6526d97b4487b2b04249125f37ffb201a",
+    "size": 85895
+   },
+   {
+    "path": "gguf-py/gguf/lazy.py",
+    "git_blob_sha1": "eae6ab5c49ec94dcc66bab41f5c70fa9122583eb",
+    "size": 11982
+   },
+   {
+    "path": "gguf-py/gguf/metadata.py",
+    "git_blob_sha1": "d5836cc68d7a96cd267e70800994bb3cc7bfcad0",
+    "size": 39318
+   },
+   {
+    "path": "gguf-py/gguf/py.typed",
+    "git_blob_sha1": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+    "size": 0
+   },
+   {
+    "path": "gguf-py/gguf/quants.py",
+    "git_blob_sha1": "c7f97e51225290124efeb327ab959d489aba7b17",
+    "size": 67627
+   },
+   {
+    "path": "gguf-py/gguf/scripts/gguf_convert_endian.py",
+    "git_blob_sha1": "7e8b2f1be7eefcceae41ad8d6b7540b13aad30d6",
+    "size": 7119
+   },
+   {
+    "path": "gguf-py/gguf/scripts/gguf_dump.py",
+    "git_blob_sha1": "8177dff386c7ee1e130ed0a013c2d297ee866439",
+    "size": 23104
+   },
+   {
+    "path": "gguf-py/gguf/scripts/gguf_editor_gui.py",
+    "git_blob_sha1": "293316afed4e497ce3e426243d9fbd30193f5c30",
+    "size": 64438
+   },
+   {
+    "path": "gguf-py/gguf/scripts/gguf_hash.py",
+    "git_blob_sha1": "3ef98992197e987d8aefc8fb5f5bf9c787e9d06a",
+    "size": 3725
+   },
+   {
+    "path": "gguf-py/gguf/scripts/gguf_new_metadata.py",
+    "git_blob_sha1": "c67436bad4af6dfcf662b23aff3d3a5bb1d26257",
+    "size": 10231
+   },
+   {
+    "path": "gguf-py/gguf/scripts/gguf_set_metadata.py",
+    "git_blob_sha1": "f5809c35c887086f8055e828719041f8ae3ea749",
+    "size": 4145
+   },
+   {
+    "path": "gguf-py/gguf/tensor_mapping.py",
+    "git_blob_sha1": "a8e7367c396be01dc6b439c50d9d40cf3263a1bd",
+    "size": 167191
+   },
+   {
+    "path": "gguf-py/gguf/utility.py",
+    "git_blob_sha1": "154351d8ed63c50f8a66cc0bb9152ec020414077",
+    "size": 13534
+   },
+   {
+    "path": "gguf-py/gguf/vocab.py",
+    "git_blob_sha1": "9b8b87cf6be72c83cd945c8adf89eeeb0fd82a25",
+    "size": 44624
+   },
+   {
+    "path": "gguf-py/pyproject.toml",
+    "git_blob_sha1": "538746817550cb6386cb71ec2e23f0b4f5e10ae3",
+    "size": 1366
+   },
+   {
+    "path": "requirements/requirements-convert_hf_to_gguf.txt",
+    "git_blob_sha1": "77df026c9a9cfda11fb562bbc60616957143a1cd",
+    "size": 265
+   },
+   {
+    "path": "requirements/requirements-convert_legacy_llama.txt",
+    "git_blob_sha1": "5f62ffee04624c2d2ff2b64fde63e57a234afb51",
+    "size": 165
+   }
+  ]
+ },
+ "quantization": {
+  "language_model": "Q4_K_M",
+  "vision_projector": "F16",
+  "intermediate": "BF16"
+ },
+ "outputs": {
+  "qari": {
+   "dir": "models/qari-ocr-0.4.0",
+   "model": "Qari-OCR-0.4.0-VL-4B-Q4_K_M.gguf",
+   "mmproj": "mmproj-Qari-OCR-0.4.0-VL-4B-F16.gguf"
+  },
+  "qwen3vl": {
+   "dir": "models/qwen3-vl-4b",
+   "model": "Qwen3-VL-4B-Instruct-Q4_K_M.gguf",
+   "mmproj": "mmproj-Qwen3-VL-4B-Instruct-F16.gguf"
+  }
+ }
+}

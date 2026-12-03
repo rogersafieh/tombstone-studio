@@ -1,0 +1,15 @@
+# Isolated build environment for scripts/build-qari.ps1 (never installed into the app's venv).
+# Versions follow llama.cpp b12776's requirements-convert_hf_to_gguf.txt; peft/accelerate/safetensors
+# are the releases compatible with transformers 4.57.6. CPU-only PyTorch wheel.
+--extra-index-url https://download.pytorch.org/whl/cpu
+torch==2.11.0+cpu
+transformers==4.57.6
+peft==0.17.1
+accelerate==1.10.1
+safetensors==0.6.2
+numpy==2.2.6
+sentencepiece==0.2.1
+protobuf==4.25.8
+tqdm==4.67.1
+pyyaml==6.0.3
+requests==2.32.5

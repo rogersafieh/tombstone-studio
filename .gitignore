@@ -1,0 +1,21 @@
+# Research data: database, derived image cache, exports (never commit photos or annotations by accident)
+data/
+*.db
+*.db-wal
+*.db-shm
+
+# Python
+backend/.venv/
+__pycache__/
+.pytest_cache/
+
+# Node
+frontend/node_modules/
+frontend/dist/
+
+# Secrets
+.env
+
+# Local model weights and inference engine (scripts/install-qwen.ps1)
+models/
+engines/

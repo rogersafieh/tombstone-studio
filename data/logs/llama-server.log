@@ -1,0 +1,31 @@
+0.00.002.804 I srv  llama_server: initializing ...
+0.00.678.670 I cmn  common_param: common_params_print_info: verbosity = 3 (adjust with the `-lv N` CLI arg)
+0.00.679.083 I srv  init_listene: The UI is disabled
+0.00.679.090 I srv  init_listene: Use --ui/--no-ui (or deprecated --webui/--no-webui) to enable/disable
+0.00.679.312 W srv  server_setup: security: no API key is set and CORS allows all origins (see https://github.com/ggml-org/llama.cpp/pull/25655)
+0.00.726.689 I srv    load_model: loading model 'C:\TombstoneAI-Studio\models\qwen3.5-4b\Qwen3.5-4B-Q4_K_M.gguf'
+0.05.776.563 I cmn          init: llama threadpool init, n_threads = 10
+0.06.112.835 W load_hparams: Qwen-VL models require at minimum 1024 image tokens to function correctly on grounding tasks
+0.06.112.842 W load_hparams: if you encounter problems with accuracy, try adding --image-min-tokens 1024
+0.06.112.842 W load_hparams: more info: https://github.com/ggml-org/llama.cpp/issues/16842
+
+0.06.965.654 I srv    load_model: loaded multimodal model, 'C:\TombstoneAI-Studio\models\qwen3.5-4b\mmproj-Qwen3.5-4B-BF16.gguf'
+0.07.168.438 I srv    load_model: initializing, n_slots = 1, n_ctx_slot = 8192, kv_unified = 'false'
+0.07.170.138 W srv          init: --cache-idle-slots requires --cache-ram, disabling
+0.07.188.202 I srv  server_run_i: model loaded
+0.07.189.056 I srv  server_on_li: listening on http://127.0.0.1:56206
+0.08.980.628 I slot       select: id  0 | task -1 | selected slot by LRU, n_tokens = 0, t_last = -1
+0.08.982.156 I slot launch_slot_: id  0 | task 0 | processing task, is_child = 0
+1.56.451.296 I slot print_timing: id  0 | task 0 | n_gen =    100, tg =   6.20 t/s, tg_3s =   6.26 t/s
+1.59.469.232 I slot print_timing: id  0 | task 0 | n_gen =    119, tg =   6.21 t/s, tg_3s =   6.30 t/s
+2.02.487.931 I slot print_timing: id  0 | task 0 | n_gen =    136, tg =   6.13 t/s, tg_3s =   5.63 t/s
+2.05.498.834 I slot print_timing: id  0 | task 0 | n_gen =    155, tg =   6.15 t/s, tg_3s =   6.31 t/s
+2.08.519.177 I slot print_timing: id  0 | task 0 | n_gen =    171, tg =   6.06 t/s, tg_3s =   5.30 t/s
+2.11.523.751 I slot print_timing: id  0 | task 0 | n_gen =    184, tg =   5.89 t/s, tg_3s =   4.33 t/s
+2.14.668.166 I slot print_timing: id  0 | task 0 | n_gen =    202, tg =   5.88 t/s, tg_3s =   5.72 t/s
+2.17.753.978 I slot print_timing: id  0 | task 0 | prompt eval time =   91489.48 ms /  1688 tokens (   54.20 ms per token,    18.45 tokens per second)
+2.17.753.996 I slot print_timing: id  0 | task 0 |        eval time =   37282.08 ms /   221 tokens (  169.46 ms per token,     5.90 tokens per second)
+2.17.753.999 I slot print_timing: id  0 | task 0 |       total time =  128771.56 ms /  1909 tokens
+2.17.754.004 I slot print_timing: id  0 | task 0 |    graphs reused =        219
+2.17.754.006 I slot print_timing: id  0 | task 0 |   graph reallocs =          0    /     0        (same size) / (changed size)
+2.17.754.133 I slot      release: id  0 | task 0 | stop processing: n_tokens = 1908, truncated = 0

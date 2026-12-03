@@ -1,0 +1,1172 @@
+﻿image: arabic gravestones/Maghar Mosque/13345 - كلية خضر.jpeg
+groundtruth: firstName: كلية | lastName: خضر | fatherName: محمود | birthYear: 1924 | deathDay: 31 | deathMonth: 1 | deathYear: 2004
+
+image: arabic gravestones/Maghar Mosque/13346 - سمية سلامة.jpeg
+groundtruth: firstName: سمية | lastName: سلامة | fatherName: نمر | deathDay: 5 | deathMonth: 5 | deathYear: 2001
+
+image: arabic gravestones/Maghar Mosque/13348 - فاطمة طوافرة.jpeg
+groundtruth: firstName: فاطمة | lastName: طوافرة | fatherName: محمد علي | deathDay: 16 | deathMonth: 12 | deathYear: 1991
+
+image: arabic gravestones/Maghar Mosque/13349 - آمنة ابو الهيجاء.jpeg
+groundtruth: firstName: آمنة | lastName: ابو الهيجاء | fatherName: يوسف | birthYear: 1913 | deathYear: 1995
+
+image: arabic gravestones/Maghar Mosque/13350 - محمود ابو صلاح.jpeg
+groundtruth: firstName: محمود | lastName: ابو صلاح | fatherName: محمد | birthYear: 1929 | deathDay: 10 | deathMonth: 7 | deathYear: 2000
+
+image: arabic gravestones/Maghar Mosque/13351 - اسامة ابو صلاح.jpeg
+groundtruth: firstName: اسامة | lastName: ابو صلاح | fatherName: محمود | birthDay: 11 | birthMonth: 6 | birthYear: 1975 | deathDay: 22 | deathMonth: 2 | deathYear: 2004
+
+image: arabic gravestones/Maghar Mosque/13352 - نجيب سلامة.jpeg
+groundtruth: firstName: نجيب | lastName: سلامة | fatherName: رشيد | birthYear: 1937 | deathYear: 2004
+
+image: arabic gravestones/Maghar Mosque/13353 - بهان سلامة.jpeg
+groundtruth: firstName: بهان | lastName: سلامة | birthDay: 30 | birthMonth: 4 | birthYear: 1986 | deathDay: 27 | deathMonth: 11 | deathYear: 1999
+
+image: arabic gravestones/Maghar Mosque/13354 - عميد عايدة.jpeg
+groundtruth: firstName: عميد | lastName: عايدة | fatherName: سلمان | birthDay: 19 | birthMonth: 2 | birthYear: 1974 | deathDay: 2 | deathMonth: 11 | deathYear: 2002
+
+image: arabic gravestones/Maghar Mosque/13355 - عفاف جرادات.jpeg
+groundtruth: firstName: عفاف | lastName: جرادات | fatherName: محمود | birthYear: 1977 | deathDay: 10 | deathMonth: 7 | deathYear: 2001
+
+image: arabic gravestones/Maghar Mosque/13356 - صالح عايدي.jpeg
+groundtruth: firstName: صالح | lastName: عايدي | fatherName: حسين | birthMonth: 2 | birthYear: 1932 | deathDay: 24 | deathMonth: 10 | deathYear: 1990
+
+image: arabic gravestones/Maghar Mosque/13357 - محمد ابو ناصر.jpeg
+groundtruth: firstName: محمد | lastName: ابو ناصر | fatherName: كايد | birthYear: 1944 | deathDay: 8 | deathMonth: 8 | deathYear: 1997
+
+image: arabic gravestones/Maghar Mosque/13358 - ماجد ذيب.jpeg
+groundtruth: firstName: ماجد | lastName: ذيب | fatherName: كايد | birthYear: 1954 | deathDay: 8 | deathMonth: 5 | deathYear: 2001
+
+image: arabic gravestones/Maghar Mosque/13359 - صالح شيني.jpeg
+groundtruth: firstName: صالح | lastName: شيني | fatherName: محمود | birthMonth: 2 | birthYear: 1915 | deathDay: 26 | deathMonth: 3 | deathYear: 1997
+
+image: arabic gravestones/Maghar Mosque/13360 - اسعد  عبد الرحمن.jpeg
+groundtruth: firstName: اسعد  | lastName: عبد الرحمن | fatherName: احمد | birthYear: 1906 | deathDay: 13 | deathMonth: 1 | deathYear: 1999
+
+image: arabic gravestones/Maghar Mosque/13361 - نايف سلامة.jpeg
+groundtruth: firstName: نايف | lastName: سلامة | fatherName: حسن | birthYear: 1923 | deathDay: 12 | deathMonth: 11 | deathYear: 2000
+
+image: arabic gravestones/Maghar Mosque/13362 - انيسة شيني.jpeg
+groundtruth: firstName: انيسة | lastName: شيني | fatherName: احمد | birthDay: 1 | birthMonth: 6 | birthYear: 1937 | deathDay: 13 | deathMonth: 1 | deathYear: 2000
+
+image: arabic gravestones/Maghar Mosque/13363 - عالية ابو شملة.jpeg
+groundtruth: firstName: عالية | lastName: ابو شملة | fatherName: اسمر | deathDay: 9 | deathMonth: 10 | deathYear: 2005
+
+image: arabic gravestones/Maghar Mosque/13364 - محمد  خطيب.jpeg
+groundtruth: firstName: محمد  | lastName: خطيب | fatherName: انيس | birthYear: 1937 | deathDay: 20 | deathMonth: 9 | deathYear: 2005
+
+image: arabic gravestones/Old Tiberias Christian/14794 - shafeka,شفية,שפיקה' שרש,shorosh,شرش.jpg
+groundtruth: firstName: shafeka,شفية,שפיקה' | lastName: שרש,shorosh,شرش | fatherName: נביל,nabeel,نبيل | age: 54 | birthMonth: 4 | birthYear: 1884 | deathMonth: 5 | deathYear: 1938 | symbols: Cross
+
+image: arabic gravestones/Old Tiberias Christian/14795.jpg
+groundtruth: does not contain text
+
+image: arabic gravestones/Old Tiberias Christian/14796.jpg
+groundtruth: does not contain text
+
+image: arabic gravestones/Old Tiberias Christian/14797.jpg
+groundtruth: does not contain text
+
+image: arabic gravestones/Old Tiberias Christian/14798.jpg
+groundtruth: does not contain text
+
+image: arabic gravestones/Old Tiberias Christian/14799.jpg
+groundtruth: symbols: Cross
+
+image: arabic gravestones/Old Tiberias Christian/14800 - Martinus Decker.jpg
+groundtruth: firstName: Martinus | lastName: Decker | birthDay: 16 | birthMonth: 7 | birthYear: 1875 | deathDay: 31 | deathMonth: 5 | deathYear: 1907 | locationBirth: Vienna Austria | profession: Dr professor | placeOfDeath: Tiberias | epitaph: Dr Martinus Decker Professor Natus Viennae Austria Die 16 Julii 1875 Obiit Ante Tiberiadem Die 31 Maji 1907 RIP | symbols: Cross
+
+image: arabic gravestones/Old Tiberias Christian/14801.jpg
+groundtruth: deathYear: 1896 | symbols: Cross
+
+image: arabic gravestones/Old Tiberias Christian/14801_2.jpg
+groundtruth: deathYear: 1896 | symbols: Cross
+
+image: arabic gravestones/Old Tiberias Christian/14802 - Gertrude Mary Dowson.jpg
+groundtruth: firstName: Gertrude Mary | lastName: Dowson | birthDay: 15 | birthMonth: 4 | birthYear: 1843 | deathDay: 29 | deathMonth: 4 | deathYear: 1888 | symbols: Cross
+
+image: arabic gravestones/Old Tiberias Christian/14803.jpg
+groundtruth: does not contain text
+
+image: arabic gravestones/Old Tiberias Christian/14804 - מרתא,مرتا،merta אלבולס،البولص،alboulos.jpg
+groundtruth: firstName: מרתא,مرتا،merta | lastName: אלבולס،البولص،alboulos | fatherName: יוסף,يوسف،yousef | age: 50 | birthDay: 22 | birthMonth: 11 | birthYear: 1879 | deathDay: 17 | deathMonth: 9 | deathYear: 1929 | paintingOrSculptures: החזון של ג'ון 2:10 | epitaph: כתוב על האבן: هنا راقدة بالرّب المرحومة مرتا بنت يوسف البولص المتوفية ١٧ ايلول ١٩٢٩ وقد ولدت في ٢٢ تشرين الثاني ١٨٧٩ كن بنيًا الى الموت فسأعطيك اكليل الحياه رؤيا يوحنا ص٢:ع١٠ כאן שוכבת מרתה בת יוסף אל-בולאס, שמתה ב-17 בספטמבר 1929. היא נולדה ב-22 בנובמבר 1879 היה איתן עד המוות, ואני אתן לך את כתר החיים התגלות של גון, עמ' 2: נ' 10 | symbols: Leaves
+
+image: arabic gravestones/Old Tiberias Christian/14804_2 - מרתא,مرتا،merta אלבולס،البولص،alboulos.jpg
+groundtruth: firstName: מרתא,مرتا،merta | lastName: אלבולס،البولص،alboulos | fatherName: יוסף,يوسف،yousef | age: 50 | birthDay: 22 | birthMonth: 11 | birthYear: 1879 | deathDay: 17 | deathMonth: 9 | deathYear: 1929 | paintingOrSculptures: החזון של ג'ון 2:10 | epitaph: כתוב על האבן: هنا راقدة بالرّب المرحومة مرتا بنت يوسف البولص المتوفية ١٧ ايلول ١٩٢٩ وقد ولدت في ٢٢ تشرين الثاني ١٨٧٩ كن بنيًا الى الموت فسأعطيك اكليل الحياه رؤيا يوحنا ص٢:ع١٠ כאן שוכבת מרתה בת יוסף אל-בולאס, שמתה ב-17 בספטמבר 1929. היא נולדה ב-22 בנובמבר 1879 היה איתן עד המוות, ואני אתן לך את כתר החיים התגלות של גון, עמ' 2: נ' 10 | symbols: Leaves
+
+image: arabic gravestones/Old Tiberias Christian/14805.jpg
+groundtruth: does not contain text
+
+image: arabic gravestones/Old Tiberias Christian/14806.jpg
+groundtruth: does not contain text
+
+image: arabic gravestones/Old Tiberias Christian/14807.jpg
+groundtruth: does not contain text
+
+image: arabic gravestones/Old Tiberias Christian/14808 - الياس,אלאיס,Elias جريس,גרייס,jeries.jpg
+groundtruth: firstName: الياس,אלאיס,Elias | lastName: جريس,גרייס,jeries | deathYear: 1922 | epitaph: هذا قبر الفقير الياس الجريس توفى في سنة 1922 זהו קברו של אליאס אל-ג'ריס המסכן, שמת ב-1922 This is the grave of the poor Elias Al-Jaris, who died in 1922 | symbols: Cross
+
+image: arabic gravestones/Old Tiberias Christian/14808_2 - الياس,אלאיס,Elias جريس,גרייס,jeries.jpg
+groundtruth: firstName: الياس,אלאיס,Elias | lastName: جريس,גרייס,jeries | deathYear: 1922 | epitaph: هذا قبر الفقير الياس الجريس توفى في سنة 1922 זהו קברו של אליאס אל-ג'ריס המסכן, שמת ב-1922 This is the grave of the poor Elias Al-Jaris, who died in 1922 | symbols: Cross
+
+image: arabic gravestones/Old Tiberias Christian/14809.jpg
+groundtruth: does not contain text
+
+image: arabic gravestones/Old Tiberias Christian/14809_2.jpg
+groundtruth: does not contain text
+
+image: arabic gravestones/Old Tiberias Christian/14810 - סארא,SARA,سارا גהשאן,Jahshan,جهشان.jpg
+groundtruth: firstName: סארא,SARA,سارا | lastName: גהשאן,Jahshan,جهشان | fatherName: اسكندر,askandar,אסקנדר | age: 55 | birthYear: 1870 | deathYear: 1925 | epitaph: هذا ضريح المرحوم ساره اسكندر جهشان ولدت سنة 1860 وتوفية 1925 זהו קברו של הנפטר שרה איסקנדר ג'השן נולדה 1860 ומת ב-1925 This is the tomb of the deceased Sarah Iskander Jahshan was born 1860 and died in 1925 | symbols: Cross
+
+image: arabic gravestones/Old Tiberias Christian/14810_2 - סארא,SARA,سارا גהשאן,Jahshan,جهشان.jpg
+groundtruth: firstName: סארא,SARA,سارا | lastName: גהשאן,Jahshan,جهشان | fatherName: اسكندر,askandar,אסקנדר | age: 55 | birthYear: 1870 | deathYear: 1925 | epitaph: هذا ضريح المرحوم ساره اسكندر جهشان ولدت سنة 1860 وتوفية 1925 זהו קברו של הנפטר שרה איסקנדר ג'השן נולדה 1860 ומת ב-1925 This is the tomb of the deceased Sarah Iskander Jahshan was born 1860 and died in 1925 | symbols: Cross
+
+image: arabic gravestones/Old Tiberias Christian/14811.jpg
+groundtruth: does not contain text
+
+image: arabic gravestones/Old Tiberias Christian/14812 - חליל,khalil,خليل ريثوني,ריתוני,Rithony.jpg
+groundtruth: firstName: חליל,khalil,خليل | lastName: ريثوني,ריתוני,Rithony | fatherName: סלימאן,sleman,سليمان | age: 68 | birthYear: 1860 | deathYear: 1928 | locationBirth: צפת,صفد,safed | placeOfDeath: Tiberias,טבריה,طبريا | paintingOrSculptures: مسيحية | epitaph: خليل سليمان ريثوني ولد في صفد سنة 1860 توفى في طبريا سنة 1928 مسيحية הוא נולד בצפת בשנה 1860 נפטר בטבריה ב-1928 נוצרי 1860 He was born in Safed in the year He died in Tiberias in 1928 Christian | symbols: Leaves, cross
+
+image: arabic gravestones/Old Tiberias Christian/14813.jpg
+groundtruth: does not contain text
+
+image: arabic gravestones/Old Tiberias Christian/14814.jpg
+groundtruth: does not contain text
+
+image: arabic gravestones/Old Tiberias Christian/14815.jpg
+groundtruth: does not contain text
+
+image: arabic gravestones/Old Tiberias Christian/14816 - אליאס,Elias,الياس אלחדאד,Haddad,حداد.jpg
+groundtruth: firstName: אליאס,Elias,الياس | lastName: אלחדאד,Haddad,حداد | age: 78 | birthYear: 1846 | deathYear: 1924 | paintingOrSculptures: تفحده الله في برِهِ ورضوانهِ | epitaph: هذا خير المرحوم الياس الحداد المتوفي في 9 ايلول سنة 1924 وله من العمر 78 سنة تفحده الله في برِهِ ورضوانهِ זהו הטוב שבנפטר אליאס אל-חדד, נפטר ב-9 בספטמבר 1924 הוא בן 78 ישתבח ה' בצדקתו ובסיפוקו This is the best of the deceased Elias Al-Haddad On September 9, 1924 He is 78 years old May God praise him in his righteousness and satisfaction | symbols: Cross
+
+image: arabic gravestones/Old Tiberias Christian/14816_2 - אליאס,Elias,الياس אלחדאד,Haddad,حداد.jpg
+groundtruth: firstName: אליאס,Elias,الياس | lastName: אלחדאד,Haddad,حداد | age: 78 | birthYear: 1846 | deathYear: 1924 | paintingOrSculptures: تفحده الله في برِهِ ورضوانهِ | epitaph: هذا خير المرحوم الياس الحداد المتوفي في 9 ايلول سنة 1924 وله من العمر 78 سنة تفحده الله في برِهِ ورضوانهِ זהו הטוב שבנפטר אליאס אל-חדד, נפטר ב-9 בספטמבר 1924 הוא בן 78 ישתבח ה' בצדקתו ובסיפוקו This is the best of the deceased Elias Al-Haddad On September 9, 1924 He is 78 years old May God praise him in his righteousness and satisfaction | symbols: Cross
+
+image: arabic gravestones/Old Tiberias Christian/14817.jpg
+groundtruth: does not contain text
+
+image: arabic gravestones/Old Tiberias Christian/14818 - Hane,حنى,חאני khoury,خوري ,חורי.jpg
+groundtruth: firstName: Hane,حنى,חאני | lastName: khoury,خوري ,חורי | fatherName: שקר,شكر,shokr | age: 22 | birthYear: 1915 | deathDay: 18 | deathMonth: 10 | deathYear: 1937 | epitaph: هنا ترقد بالرٌب حنى شكر الخوري ولدت سنة 1915 وتوفت في 18 تشرين اول سنة 1937 "يا زائر قبري قبلًا كنتُ مثلك وغدًا وتكونَ مثلي " כאן שוכבת חאני שקר חורי נולדה בשנת 1915 ונפטרה באוקטובר בשנת 1937 "הו מבקר קברי, הייתי שם קודם מחר תהיה כמוני" Here lies Hani shakr Khoury Born in 1915 and died in October in 1937 “O grave visitor, I have been there before tomorrow and be like me" | symbols: Cross
+
+image: arabic gravestones/Old Tiberias Christian/14818_2 - Hane,حنى,חאני khoury,خوري ,חורי.jpg
+groundtruth: firstName: Hane,حنى,חאני | lastName: khoury,خوري ,חורי | fatherName: שקר,شكر,shokr | age: 22 | birthYear: 1915 | deathDay: 18 | deathMonth: 10 | deathYear: 1937 | epitaph: هنا ترقد بالرٌب حنى شكر الخوري ولدت سنة 1915 وتوفت في 18 تشرين اول سنة 1937 "يا زائر قبري قبلًا كنتُ مثلك وغدًا وتكونَ مثلي " כאן שוכבת חאני שקר חורי נולדה בשנת 1915 ונפטרה באוקטובר בשנת 1937 "הו מבקר קברי, הייתי שם קודם מחר תהיה כמוני" Here lies Hani shakr Khoury Born in 1915 and died in October in 1937 “O grave visitor, I have been there before tomorrow and be like me" | symbols: Cross
+
+image: arabic gravestones/Old Tiberias Christian/14819.jpg
+groundtruth: does not contain text
+
+image: arabic gravestones/Old Tiberias Christian/14820 - וליד،وليد.jpg
+groundtruth: firstName: וליד،وليد
+
+image: arabic gravestones/Old Tiberias Christian/14820_2 - וליד،وليد.jpg
+groundtruth: firstName: וליד،وليد
+
+image: arabic gravestones/Old Tiberias Christian/14821.jpg
+groundtruth: does not contain text
+
+image: arabic gravestones/Sheikh Badr/16234 - גבריאל לפלר.jpg
+groundtruth: firstName: גבריאל | lastName: לפלר | location: חלקה  ז-ח | fatherName: קלונימס | motherName: ציפורה | age: 23 | jewishDeathDay: כב | jewishDeathMonth: טבת | jewishDeathYear: תשי | locationBirth: מבלשא דירמט הונגריה | epitaph: לזכר נשמות הקדושים אבינו ר' קלונימוס ב"ר גבריאל. אמנו מ' צפורה בת דוד אחותנו מחלה שנספו בשואת אושוויץ תש"ד הי"ד תנצבה | secondaryGrave: לזכר נשמות הקדושים  אבינו ר' קלונימוס ב"ר גבריאל. אמנו מ' צפורה בת דוד אחותנו מחלה שנספו בשואת אושוויץ תש"ד הי"ד תנצבה
+
+image: arabic gravestones/Sheikh Badr/16235 - אברהם לנגר.jpg
+groundtruth: firstName: אברהם | lastName: לנגר | location: חלקה כ"ה נפטר בגיל ל' י אדר ב'  | fatherName: שרגא פיביל | age: 30 | jewishDeathDay: י | jewishDeathMonth: אדר ב | jewishDeathYear: תשיא | nickname: רומי | epitaph: אברהם (רומי) בר (בן רב) שרגא פיביל עה (עליו השלום) נפטר בגיל ל י אדר ב תשיא תנצבה
+
+image: arabic gravestones/Sheikh Badr/16236 - קרל קלונימוס לוי.jpg
+groundtruth: firstName: קרל | lastName: קלונימוס לוי | location: חלקה ז -ח | fatherName: עמנואל | motherName: ז'נט | age: 86 | birthDay: 26 | birthMonth: 9 | birthYear: 1864 | deathDay: 11 | deathMonth: 1 | deathYear: 1950 | jewishBirthDay: כה | jewishBirthMonth: אלול | jewishBirthYear: תרכד | jewishDeathDay: כב | jewishDeathMonth: טבת | jewishDeathYear: תשי | locationBirth: מגדבורג גרמניה | profession: ד"ר | placeOfDeath: ירושלים
+
+image: arabic gravestones/Sheikh Badr/16237 - עזרא רוברט טרבולוס.jpg
+groundtruth: firstName: עזרא רוברט | lastName: טרבולוס | location: חלקה  | fatherName: חיים | age: 22 | jewishDeathDay: י | jewishDeathMonth: אדר ב'  | jewishDeathYear: תשי"א
+
+image: arabic gravestones/Sheikh Badr/16238 - יעקב חי הכהן.jpg
+groundtruth: firstName: יעקב חי | lastName: הכהן | location: טז | fatherName: יוסף | jewishDeathDay: כז | jewishDeathMonth: טבת | jewishDeathYear: תשי | epitaph: הזקן הכשר רוצו"ה משכים ומעאיב בביהכ"נ
+
+image: arabic gravestones/Sheikh Badr/16239 - מסעוד סבן.jpg
+groundtruth: firstName: מסעוד | lastName: סבן | location: חלקה כ "  | fatherName: דויד | age: 65 | jewishDeathDay: ד | jewishDeathMonth: אדר ב' | jewishDeathYear: תשי"א | placeOfDeath: ירושלים | epitaph: מ"ק הישר 
+
+image: arabic gravestones/Sheikh Badr/16240 - יחיא חג'בי.jpg
+groundtruth: firstName: יחיא | lastName: חג'בי | location: טז | fatherName: שלמה | age: 18 | jewishDeathDay: כט | jewishDeathMonth: טבת | jewishDeathYear: תשי | deathCircumstances: נקטף בדמי ימיו | epitaph: פנ אבי היקר יחיא חג'בי בן שלמה זל נקטף בדמי ימיו ביום כט טבת תשי בגיל חי שנים זכרך לא ימוש מלבי תנצבה
+
+image: arabic gravestones/Sheikh Badr/16241 - אברהם שרויטמן.jpg
+groundtruth: firstName: אברהם | lastName: שרויטמן | location: חלקה כ"  | jewishBirthDay: ח | jewishBirthMonth: אייר | jewishBirthYear: תרנ"ב | jewishDeathDay: ב | jewishDeathMonth: תשרי | jewishDeathYear: תשי"א | placeOfDeath: ירושלים | epitaph: עשית צדק וגמילת חסדים הייתה דרך חייו ישר ונאמן לזולתו היה בכל הליכותיו ת.נ.צ.ב.
+
+image: arabic gravestones/Sheikh Badr/16242 - שמואל אריה.jpg
+groundtruth: firstName: שמואל | lastName: אריה | location: טז | fatherName: צבי | age: 75 | jewishDeathDay: ח | jewishDeathMonth: שבט | jewishDeathYear: תשי | profession: ד"ר | epitaph: שמואל שפט עדתו שלושים שנה מבאר תורתו השקה למי שאליו פנה ובמסירות נפש דאג לתלמידים אב ופטרוןלמוכי גורל אומללים לחמו נתן מימיו נאמנים אריה שבחבורה ראש לרבנים רועה נאמן לעם אמונים. ירד לעמקה של תורה הוגה דעות והורה בינה | secondaryGrave: קיימת מצורפת תמונה
+
+image: arabic gravestones/Sheikh Badr/16242_2 - שמואל אריה.jpg
+groundtruth: firstName: שמואל | lastName: אריה | location: טז | fatherName: צבי | age: 75 | jewishDeathDay: ח | jewishDeathMonth: שבט | jewishDeathYear: תשי | profession: ד"ר | epitaph: שמואל שפט עדתו שלושים שנה מבאר תורתו השקה למי שאליו פנה ובמסירות נפש דאג לתלמידים אב ופטרוןלמוכי גורל אומללים לחמו נתן מימיו נאמנים אריה שבחבורה ראש לרבנים רועה נאמן לעם אמונים. ירד לעמקה של תורה הוגה דעות והורה בינה | secondaryGrave: קיימת מצורפת תמונה
+
+image: arabic gravestones/Sheikh Badr/16243 - אלישבע כהן.jpg
+groundtruth: firstName: אלישבע | lastName: כהן | location: חלקה כה | fatherName: שאול | jewishDeathDay: ט | jewishDeathMonth: ניסן | jewishDeathYear: תשיד
+
+image: arabic gravestones/Sheikh Badr/16244 - אלזא שרה שטרן.jpg
+groundtruth: firstName: אלזא שרה | lastName: שטרן | fatherName: קרל פנחס | jewishBirthMonth: תמוז | jewishBirthYear: תרמה | jewishDeathDay: ז | jewishDeathMonth: ניסן | jewishDeathYear: תשיא | locationBirth: וינה
+
+image: arabic gravestones/Sheikh Badr/16245 - אברהם קריאף.jpg
+groundtruth: firstName: אברהם | lastName: קריאף | location: חלקה  | jewishDeathDay: כ"ט | jewishDeathMonth: אלול | jewishDeathYear: תש"י | placeOfDeath: ירושלים
+
+image: arabic gravestones/Sheikh Badr/16246 - חוה מודלינגר.jpg
+groundtruth: firstName: חוה | lastName: מודלינגר | location: חלקה כה | fatherName: מנחם מנדל | maidenName: מרגוליס | jewishDeathDay: ו | jewishDeathMonth: ניסן | jewishDeathYear: תשיא
+
+image: arabic gravestones/Sheikh Badr/16247 - לונה לוי.jpg
+groundtruth: firstName: לונה | lastName: לוי | location: חלקה כה | fatherName: יעקב | maidenName: קוריאט | jewishDeathDay: כה | jewishDeathMonth: אדר ב | jewishDeathYear: תשיא
+
+image: arabic gravestones/Sheikh Badr/16248 - יחיאל קיטניק.jpg
+groundtruth: firstName: יחיאל | lastName: קיטניק | location: חלקה  | fatherName: אברהם | age: 33 | jewishDeathDay: כ"ט | jewishDeathMonth: אלול | jewishDeathYear: תש"י | deathCircumstances: מחלה קשה | placeOfDeath: ירושלים
+
+image: arabic gravestones/Sheikh Badr/16249 - חביבה כהן.jpg
+groundtruth: firstName: חביבה | lastName: כהן | location: חלקה כה | fatherName: אליהו | motherName: טובה | jewishDeathDay: כז | jewishDeathMonth: אלול | jewishDeathYear: תשי
+
+image: arabic gravestones/Sheikh Badr/16250 - יונתן בן שמעון.jpg
+groundtruth: firstName: יונתן | lastName: בן שמעון | location: חלקה כא | fatherName: אברהם | jewishDeathDay: ה  | jewishDeathMonth: אדר | jewishDeathYear: תש״י | nickname: ג׳וג׳ו | deathCircumstances: נהרג ממוקש | profession: חניך חות הלימוד בירושלים
+
+image: arabic gravestones/Sheikh Badr/16251 - יהודה סרגוסי.jpg
+groundtruth: firstName: יהודה | lastName: סרגוסי | location: חלקה כה | fatherName: משה | age: 82
+
+image: arabic gravestones/Sheikh Badr/16252 - נעמי נטה פישמן.jpg
+groundtruth: firstName: נעמי נטה | lastName: פישמן | location: כא | fatherName: נתן | age: 0 | jewishBirthDay: יז | jewishBirthMonth: סיון | jewishBirthYear: תשי | jewishDeathDay: ד | jewishDeathMonth: תמוז | jewishDeathYear: תשי
+
+image: arabic gravestones/Sheikh Badr/16253 - יוסף ברטלר.jpg
+groundtruth: firstName: יוסף | lastName: ברטלר | location: חלקה כה | fatherName: חיים | jewishBirthDay: טו | jewishBirthMonth: אדר | jewishBirthYear: תרנה | jewishDeathDay: יג  | jewishDeathMonth: אלול | jewishDeathYear: תשי | locationBirth: סרייבו
+
+image: arabic gravestones/Sheikh Badr/16254 - יצחק רייז.jpg
+groundtruth: firstName: יצחק | lastName: רייז | location: חלקה  | jewishDeathDay: כ"ח | jewishDeathMonth: אלול | jewishDeathYear: תש"י | placeOfDeath: ירושלים
+
+image: arabic gravestones/Sheikh Badr/16255 - ישראל ציפרט.jpg
+groundtruth: firstName: ישראל | lastName: ציפרט | location: חלקה כ״א  | fatherName: יובף | jewishDeathDay: כד  | jewishDeathMonth: אדר | jewishDeathYear: תש״י | deathCircumstances: נהרג ממוקש | profession: חניך חות הלימוד בירושלים
+
+image: arabic gravestones/Sheikh Badr/16256 - שלמה לוי.jpg
+groundtruth: firstName: שלמה | lastName: לוי | location: כא | fatherName: בנימין | motherName: חנה | age: 12 | jewishDeathDay: כח | jewishDeathMonth: אייר | jewishDeathYear: תשי | deathCircumstances: תאונת דרכים
+
+image: arabic gravestones/Sheikh Badr/16257 - מרים קוקה.jpg
+groundtruth: firstName: מרים | lastName: קוקה | location: חלקה כה | motherName: כאזנה | deathYear: 1950 | jewishDeathDay: כט | jewishDeathMonth: אלול | jewishDeathYear: תשי
+
+image: arabic gravestones/Sheikh Badr/16258 - אברהם יהושע לוין.jpg
+groundtruth: firstName: אברהם יהושע | lastName: לוין | location: חלקה  | fatherName: טוביה  | jewishDeathDay: כ"ג | jewishDeathMonth: אלול | jewishDeathYear: תש"י | placeOfDeath: ירושלים
+
+image: arabic gravestones/Sheikh Badr/16259 - עטל לנדאו.jpg
+groundtruth: firstName: עטל | lastName: לנדאו | location: חלקה כה | fatherName: פנחס דוד | maidenName: הלוי | jewishDeathDay: ה | jewishDeathMonth: תשרי | jewishDeathYear: תרסז
+
+image: arabic gravestones/Sheikh Badr/16260 - מרים סטרנה רייזה.jpg
+groundtruth: firstName: מרים סטרנה | lastName: רייזה | location: חלקה כא | fatherName: אברהם זלמן שניאורזון מחברון  | jewishDeathDay: ה | jewishDeathMonth: סיון | jewishDeathYear: תשי | nickname: האשה הצנועה  | locationBirth: חברון | epitaph: פנ (פה נקברה) האשה הצנועה מרים סטרנה רייזה בר (בת רב) אברהם זלמן שניארזון מחברון אהר״ה (אשת הרב החסיד) אברהם דוד טוביה דיאמנד נכדת בעל התניא זיע״א (זכותו יגן עלינו אמן) נלבע (נקלחה בטרם עת) ה סיון תשי תנצבה 
+
+image: arabic gravestones/Sheikh Badr/16261 - משה בארזני.jpg
+groundtruth: firstName: משה | lastName: בארזני | fatherName: אברהם | motherName: שרה | deathDay: 9 | deathMonth: 5 | deathYear: 1950 | jewishDeathDay: כב | jewishDeathMonth: אייר | jewishDeathYear: תשי | deathCircumstances: מחלה קשה
+
+image: arabic gravestones/Sheikh Badr/16262 - חנה מלכה הנשצקי.jpg
+groundtruth: firstName: חנה מלכה | lastName: הנשצקי | location: חלקה כה | fatherName: אליהו | maidenName: רפפורט | jewishDeathDay: ד | jewishDeathMonth: תשרי | jewishDeathYear: תשיא
+
+image: arabic gravestones/Sheikh Badr/16263 - מאיר גלזברג.jpg
+groundtruth: firstName: מאיר | lastName: גלזברג | location: חלקה  | jewishDeathDay: כ"ב | jewishDeathMonth: אלול | jewishDeathYear: תש"י | placeOfDeath: ירושלים
+
+image: arabic gravestones/Sheikh Badr/16264 - הרמינה פרישר.jpg
+groundtruth: firstName: הרמינה | lastName: פרישר | location: חלקה כה | fatherName: שמואל | jewishDeathDay: ו | jewishDeathMonth: תשרי | jewishDeathYear: תשיא
+
+image: arabic gravestones/Sheikh Badr/16265 - יחזקאל מרזו.jpg
+groundtruth: firstName: יחזקאל | lastName: מרזו | location: כא | fatherName: שמעון | jewishDeathDay: יב | jewishDeathMonth: אייר | jewishDeathYear: תשי | nickname: היינריך
+
+image: arabic gravestones/Sheikh Badr/16266 - שיינדל זיכרמן.jpg
+groundtruth: firstName: שיינדל | lastName: זיכרמן | location: חלקה כ״א  | fatherName: רפאל | jewishDeathDay: יא  | jewishDeathMonth: אב | jewishDeathYear: תש״י | epitaph: אשת הרה״ח יוסף זיכרמן ז״ל מקארלסבורג גרמניה
+
+image: arabic gravestones/Sheikh Badr/16267 - אורה דמתי.jpg
+groundtruth: firstName: אורה | lastName: דמתי | location: חלקה כג | fatherName: ניסים | maidenName: ונדרה | age: 54 | jewishDeathDay: ו | jewishDeathMonth: תשרי | jewishDeathYear: תשיא
+
+image: arabic gravestones/Sheikh Badr/16268 - לאה בן עזר.jpg
+groundtruth: firstName: לאה | lastName: בן עזר | location: כא | fatherName: שאול | motherName: אסנת | jewishDeathDay: א | jewishDeathMonth: סיון | jewishDeathYear: תשי | placeOfDeath: ירושלים
+
+image: arabic gravestones/Sheikh Badr/16269 - יצחק בלוך.jpg
+groundtruth: firstName: יצחק | lastName: בלוך | location: חלקה  | jewishDeathDay: כ"ב | jewishDeathMonth: אלול | jewishDeathYear: תש"י | placeOfDeath: ירושלים
+
+image: arabic gravestones/Sheikh Badr/16271 - בלה אידלשטיין.jpg
+groundtruth: firstName: בלה | lastName: אידלשטיין | fatherName: ברוך | jewishDeathDay: ו | jewishDeathMonth: אלול | jewishDeathYear: תשיא
+
+image: arabic gravestones/Sheikh Badr/16272 - לונה.jpg
+groundtruth: firstName: לונה | motherName: וידה | maidenName: ששון | jewishDeathDay: ב | jewishDeathMonth: אלול | jewishDeathYear: תשיא
+
+image: arabic gravestones/Sheikh Badr/16274 - אריה אלשטיין.jpg
+groundtruth: firstName: אריה | lastName: אלשטיין | location: חלקה  | fatherName: מנחם  | jewishDeathDay: י"ט | jewishDeathMonth: אלול | jewishDeathYear: תש"י | placeOfDeath: ירושלים
+
+image: arabic gravestones/Sheikh Badr/16275 - קלה וולף.jpg
+groundtruth: firstName: קלה | lastName: וולף | fatherName: נפתלי צבי | maidenName: הילדסהיימר | jewishBirthDay: כג | jewishBirthMonth: אייר | jewishBirthYear: תרנג | jewishDeathDay: ז | jewishDeathMonth: אלול | jewishDeathYear: תשיא
+
+image: arabic gravestones/Sheikh Badr/16276 - נדרה טוילי.jpg
+groundtruth: firstName: נדרה | lastName: טוילי | location: כא | fatherName: יוסף | maidenName: כהן | jewishDeathDay: ד | jewishDeathMonth: סיון | jewishDeathYear: תשי
+
+image: arabic gravestones/Sheikh Badr/16277 - משה חי נחמה.jpg
+groundtruth: firstName: משה חי | lastName: נחמה | fatherName: אליגריא | jewishDeathDay: ט | jewishDeathMonth: תמוז | jewishDeathYear: תשי  | nickname: הצדיק | profession: רב | epitaph: האיש היקר באדם צנוע תם וירא שמים רודף צדקה וחסד
+
+image: arabic gravestones/Sheikh Badr/16277_2 - משה חי נחמה.jpg
+groundtruth: firstName: משה חי | lastName: נחמה | fatherName: אליגריא | jewishDeathDay: ט | jewishDeathMonth: תמוז | jewishDeathYear: תשי  | nickname: הצדיק | profession: רב | epitaph: האיש היקר באדם צנוע תם וירא שמים רודף צדקה וחסד
+
+image: arabic gravestones/Sheikh Badr/16278 - חיה לאה משיוף.jpg
+groundtruth: firstName: חיה לאה | lastName: משיוף | fatherName: יעקב | maidenName: זבולון | jewishDeathDay: א | jewishDeathMonth: אלול | jewishDeathYear: תשיא
+
+image: arabic gravestones/Sheikh Badr/16279 - דודה בכר.jpg
+groundtruth: firstName: דודה | lastName: בכר | fatherName: ניסים | jewishDeathDay: כט | jewishDeathMonth: אב | jewishDeathYear: תשיא
+
+image: arabic gravestones/Sheikh Badr/16280 - אלחנן אליהו הולצמן.jpg
+groundtruth: firstName: אלחנן אליהו | lastName: הולצמן | location: חלקה  | fatherName: ישראל  | jewishDeathDay: י"ג | jewishDeathMonth: אדר ב' | jewishDeathYear: תשי"א | placeOfDeath: ירושלים
+
+image: arabic gravestones/Sheikh Badr/16281 - מרים גלעדי.jpg
+groundtruth: firstName: מרים | lastName: גלעדי | location: כב | motherName: אסתר | jewishDeathDay: ט | jewishDeathMonth: מרחשון | jewishDeathYear: תשי
+
+image: arabic gravestones/Sheikh Badr/16282 - אסתר סטולר.jpg
+groundtruth: firstName: אסתר | lastName: סטולר | location: חלקה כט | maidenName: לייבוביץ׳ | age: 39 | birthYear: 1911 | deathYear: 1950 | jewishDeathDay: א | jewishDeathMonth: תמוז  | jewishDeathYear: תש״י | deathCircumstances: נפטרה משברון לב לאחר נפילת בנה יקותיאל ז״ל במלחמת העצמאות | epitaph: צאצאיה מתרפקים על זיכרה וכואבים את חסרונה 
+
+image: arabic gravestones/Sheikh Badr/16283 - חנה הלוי.jpg
+groundtruth: firstName: חנה | lastName: הלוי | fatherName: נתן | jewishDeathDay: ט | jewishDeathMonth: אלול | jewishDeathYear: תשיא
+
+image: arabic gravestones/Sheikh Badr/16284 - יעקב מתתיה.jpg
+groundtruth: firstName: יעקב | lastName: מתתיה | location: מתחת לכב | fatherName: נכדו של יעקב מנחם מתתיה | motherName: יולנדה | jewishDeathDay: א | jewishDeathMonth: אלול | jewishDeathYear: תשפא | profession: ד"ר  | paintingOrSculptures: 3 שיבולים | epitaph: מחנך, בוטנאי, איש חזון " והנה קמה אלמתי" | symbols: אלומת שיבולים | personalMemories:  ד"ר יעקב מתתיה, בוטנאי ירושלמי וחוקר בבנק הגנים שבמכון וולקני בשנים 1978-1984 , היה מחשובי החוקרים של זני הדגן, התבלין והירק העתיקים-המסורתיים של א"י בעת האחרונה. ד"ר מתתיה, שהיה איש חזון, הבין את חשיבותם של זרעים קדומים אלה, אשר נעלמו עם המעבר המסיבי לחקלאות מתועשת. בשנים האחרונות שבהן עוד היה ניתן למצוא שרידים של זרעים אלה בכפרים הערביים בפריפריה, יצא ד"ר מתתיה למסע הצלה. הוא השקיע ימים ולילות במסעות לפינות הנידחות ביותר של הארץ, קשר קשרים עם ה"מוכתארים", איתר את הזרעים המבוקשים אצל הפלאחים המקומיים, אסף ומיין כמות אדירה של זרעים, תיעד את מקומות האיסוף ותכונות הזרעים באפן מדוקדק, ואחסן אותם כך שישתמרו לזמן ממושך. כך הציל ד"ר מתתיה מאות קווים של זרעים מסורתיים, ובפרט זרעי זנים עתיקים של חיטה שנעלמו זה מכבר מהארץ ואשר השתמרו רק באוסף שלו, במשך עשרות שנים, עד שנתגלו במרתפי מכון וולקני וזכו לגידול מחדש החל משנת 2016 . כיום משמש האוסף הייחודי של ד"ר מתתיה בסיס למחקר שעשוי לסייע בהשבחת זני החיטה בארץ. ​ ​ ​ https://www.land-of-wheat.org/cloud-solutions
+
+image: arabic gravestones/Sheikh Badr/16285 - טולה מאירצ'ק.jpg
+groundtruth: firstName: טולה | lastName: מאירצ'ק | fatherName: יוסף | maidenName: אונגר | jewishDeathDay: י | jewishDeathMonth: אלול | jewishDeathYear: תשיא
+
+image: arabic gravestones/Sheikh Badr/16286 - רבקה חזן.jpg
+groundtruth: firstName: רבקה | lastName: חזן | fatherName: חיים | maidenName: זאב | jewishDeathDay: י | jewishDeathMonth: אלול | jewishDeathYear: תשיא
+
+image: arabic gravestones/Sheikh Badr/16287 - יהודית וינשטוק.jpg
+groundtruth: firstName: יהודית | lastName: וינשטוק | fatherName: מרדכי | motherName: חנה | maidenName: גרטנר | jewishDeathDay: יא | jewishDeathMonth: אלול | jewishDeathYear: תשיא | locationBirth: פולין
+
+image: arabic gravestones/Sheikh Badr/16288 - עקיבא יוסף מינאל ערנטריי.jpg
+groundtruth: firstName: עקיבא יוסף מינאל | lastName: ערנטריי | location: חלקת תנוקות | fatherName: דוד משה הכהן | motherName: רחל | age: 27 | jewishDeathDay: יא | jewishDeathMonth: תשרי | jewishDeathYear: תשיא | locationBirth: ירושלים | profession: חייל
+
+image: arabic gravestones/Sheikh Badr/16289 - שרה רבקה.jpg
+groundtruth: firstName: שרה רבקה | fatherName: חנה | motherName: משה | maidenName: הרשלר | jewishBirthDay: יז | jewishBirthMonth: אדר א | jewishBirthYear: תשז | jewishDeathDay: יב | jewishDeathMonth: אלול | jewishDeathYear: תשיא
+
+image: arabic gravestones/Sheikh Badr/16290 - אלכסנדר מילר.jpg
+groundtruth: firstName: אלכסנדר | lastName: מילר | location: חלקה  | fatherName: יששכר | age: 63 | jewishDeathDay: כ"ג | jewishDeathMonth: ניסן | jewishDeathYear: תשי"א | placeOfDeath: ירושלים
+
+image: arabic gravestones/Sheikh Badr/16291 - שלמה זלמן חיימסון.jpg
+groundtruth: firstName: שלמה זלמן | lastName: חיימסון | fatherName: ר ברוך | jewishDeathDay: כח  | jewishDeathMonth: אייר | jewishDeathYear: תשעח | profession: רב | epitaph: מחסידי לבד איש ירושלים איש צדקה וחסד אהוב על הבריות
+
+image: arabic gravestones/Sheikh Badr/16292 - כמי אהרן.jpg
+groundtruth: firstName: כמי | lastName: אהרן | jewishDeathDay: יב | jewishDeathMonth: אלול | jewishDeathYear: תשיא
+
+image: arabic gravestones/Sheikh Badr/16293 - מיכאל קרונר.jpg
+groundtruth: firstName: מיכאל | lastName: קרונר | location: חלקה לג | jewishDeathDay: י | jewishDeathMonth: שבט | jewishDeathYear: תשיא | epitaph: בננו היקר, הילד
+
+image: arabic gravestones/Sheikh Badr/16294 - חנה מיכלוביצי.jpg
+groundtruth: firstName: חנה | lastName: מיכלוביצי | motherName: ליב | maidenName: פרידינר | jewishDeathDay: יד | jewishDeathMonth: אלול | jewishDeathYear: תשי
+
+image: arabic gravestones/Sheikh Badr/16295 - שלום שושני.jpg
+groundtruth: firstName: שלום | lastName: שושני | fatherName: יוסף | jewishDeathDay: א | jewishDeathMonth: שבט | jewishDeathYear: תשיא | epitaph: פ"נ הילד....
+
+image: arabic gravestones/Sheikh Badr/16296 - אורה.jpg
+groundtruth: firstName: אורה | fatherName: חיים | maidenName: דהרי | jewishDeathDay: ל | jewishDeathMonth: סיון | jewishDeathYear: תשיא
+
+image: arabic gravestones/Sheikh Badr/16297 - נביל משה מקמל.jpg
+groundtruth: firstName: נביל משה | lastName: מקמל | location: חלקה  | fatherName: סלח | motherName: נגיה | age: 5 | jewishDeathDay: כ"ב | jewishDeathMonth: ניסן | jewishDeathYear: תשי"א
+
+image: arabic gravestones/Sheikh Badr/16299 - לאה פניגשטיין.jpg
+groundtruth: firstName: לאה | lastName: פניגשטיין | fatherName: יהושע | maidenName: אנקר | age: 76 | jewishDeathDay: ב | jewishDeathMonth: תמוז | jewishDeathYear: תשיא | placeOfDeath: מורשה
+
+image: arabic gravestones/Sheikh Badr/16300 - יעקב ברג.jpg
+groundtruth: firstName: יעקב | lastName: ברג | location: חלקה  | jewishDeathDay: כ | jewishDeathMonth: ניסן | jewishDeathYear: תשי"א | placeOfDeath: ירושלים
+
+image: arabic gravestones/Sheikh Badr/16301 - מרים מלינקר.jpg
+groundtruth: firstName: מרים | lastName: מלינקר | location: חלקת לג | age: 6 | birthDay: 15 | birthMonth: 2 | birthYear: 1945 | deathDay: 22 | deathMonth: 5 | deathYear: 1951
+
+image: arabic gravestones/Sheikh Badr/16302 - יצחק  ארנסט הפנר.jpg
+groundtruth: firstName: יצחק  ארנסט | lastName: הפנר | location: חלקה כ"ה | fatherName: משה | age: 38 | jewishBirthDay: כ"ו | jewishBirthMonth: ניסן | jewishBirthYear: תרס"ח | jewishDeathDay: י"ד | jewishDeathMonth: ניסן | jewishDeathYear: תשי"א | placeOfDeath: ירושלים
+
+image: arabic gravestones/Sheikh Badr/16303 - גדעון אפשתין.jpg
+groundtruth: firstName: גדעון | lastName: אפשתין | location: לג | fatherName: יצחק | jewishDeathDay: ו | jewishDeathMonth: תמוז | jewishDeathYear: תשיא | epitaph: פ"נ התינוק
+
+image: arabic gravestones/Sheikh Badr/16304 - רבקה רוסו.jpg
+groundtruth: firstName: רבקה | lastName: רוסו | motherName: לונה | jewishDeathDay: יב | jewishDeathMonth: אב | jewishDeathYear: תשיא
+
+image: arabic gravestones/Sheikh Badr/16305 - מרגרט הירש.jpg
+groundtruth: firstName: מרגרט | lastName: הירש | fatherName: יוסף | maidenName: הלוי | jewishDeathDay: יג | jewishDeathMonth: אב | jewishDeathYear: תשיא
+
+image: arabic gravestones/Sheikh Badr/16306 - אבישי מיטקלצי.jpg
+groundtruth: firstName: אבישי | lastName: מיטקלצי | location: חלקת ילדים ל״ג | motherName: מרל | jewishDeathDay: ד | jewishDeathMonth: תשרי | jewishDeathYear: תשיב | epitaph: פנ (פה נקבר) בנינו ואחינו היקר הנער אבישי מיטקלצי בן מרל נקטף בדמי ימיו ד תשרי תשיב תנצבה | personalMemories: ילד מאיראן שעלה ארצה בשנת 1951. מצא פגז ביום צום גדליה.  הביא את הפגז לאימו לראות.  הפגז התפוצץ ואבישי נהרג יחד עם עוד ילד. הוא היה בן 6 במותו.
+
+image: arabic gravestones/Sheikh Badr/16307 - יצחק הובמן.jpg
+groundtruth: firstName: יצחק | lastName: הובמן | location: לג | fatherName: אברהם | jewishBirthDay: כה | jewishBirthMonth: טבת | jewishBirthYear: תשי | jewishDeathDay: כד | jewishDeathMonth: אב | jewishDeathYear: תשיא | nickname: צחי | epitaph: צחי ילד טוב ילד חמוד
+
+image: arabic gravestones/Sheikh Badr/16308 - צילה אוגליצקי.jpg
+groundtruth: firstName: צילה | lastName: אוגליצקי | fatherName: טוביה | jewishDeathDay: יב | jewishDeathMonth: אב | jewishDeathYear: תשיא
+
+image: arabic gravestones/Sheikh Badr/16309 - ששון אפרתי.jpg
+groundtruth: firstName: ששון | lastName: אפרתי | location: חלקת ילדים לג | fatherName: יצחק | jewishDeathDay: ד | jewishDeathMonth: תשרי | jewishDeathYear: תשיב | deathCircumstances: נקטף בדמי ימיו | epitaph: פנ (פה נקבר) בננו אחינו היקר הנער ששון בר (בן רב) יצחק אפרתי נקטף בדמי ימיו ד תשרי תשיב תנצבה
+
+image: arabic gravestones/Sheikh Badr/16310 - שרה סמואלוב.jpg
+groundtruth: firstName: שרה | lastName: סמואלוב | fatherName: שלמה | maidenName: הלוי | jewishDeathDay: יג | jewishDeathMonth: אב | jewishDeathYear: תשיא
+
+image: arabic gravestones/Sheikh Badr/16311 - משה קינגסהפר ישראל.jpg
+groundtruth: firstName: משה | lastName: קינגסהפר ישראל | location: לג | fatherName: יעקב יהודה | age: 40 | jewishDeathDay: יג | jewishDeathMonth: סיון | jewishDeathYear: תשיא
+
+image: arabic gravestones/Sheikh Badr/16312 - רוזה מונטג.jpg
+groundtruth: firstName: רוזה | lastName: מונטג | age: 70 | jewishDeathDay: יג | jewishDeathMonth: אב | jewishDeathYear: תשיא
+
+image: arabic gravestones/Sheikh Badr/16313 - יהודה קולונימוס אופלאטקא.jpg
+groundtruth: firstName: יהודה | lastName: קולונימוס אופלאטקא | location: חלקה  | jewishDeathDay: י"א | jewishDeathMonth: ניסן | jewishDeathYear: תש"י | placeOfDeath: ירושלים
+
+image: arabic gravestones/Sheikh Badr/16314 - שלמה כספי.jpg
+groundtruth: firstName: שלמה | lastName: כספי | location: חלקה לג | fatherName: ציון | motherName: יוכבד | jewishDeathDay: כד | jewishDeathMonth: חשוון | jewishDeathYear: תשיא  | epitaph: זכרך לא ימוש מלבנו לעד
+
+image: arabic gravestones/Sheikh Badr/16315 - מרים קינגסהפר.jpg
+groundtruth: firstName: מרים | lastName: קינגסהפר | location: כג | fatherName: יהודה | maidenName: אלטמן | jewishBirthDay: טו | jewishBirthMonth: טבת | jewishBirthYear: תרלז | jewishDeathDay: יב | jewishDeathMonth: חשון | jewishDeathYear: תשיא | epitaph: אמנו היקרה...
+
+image: arabic gravestones/Sheikh Badr/16316 - דוד חיים נחמיאש.jpg
+groundtruth: firstName: דוד חיים | lastName: נחמיאש | location: חלקה כט | fatherName: כומהר״ר ר׳ שלמה נחמיאש | deathDay: 17 | deathMonth: 12 | deathYear: 1950 | jewishDeathDay: כח | jewishDeathMonth: טבת | jewishDeathYear: תשיא  | deathCircumstances: נרצח ע״י הליגיון הירדני
+
+image: arabic gravestones/Sheikh Badr/16317 - לאה כהן.jpg
+groundtruth: firstName: לאה | lastName: כהן | motherName: שמחה | age: 45 | jewishDeathMonth: אב | jewishDeathYear: תשיא
+
+image: arabic gravestones/Sheikh Badr/16318 - מינה הורוביץ.jpg
+groundtruth: firstName: מינה | lastName: הורוביץ | fatherName: צבי | maidenName: זלמן | jewishDeathDay: כט | jewishDeathMonth: תמוז | jewishDeathYear: תשיא
+
+image: arabic gravestones/Sheikh Badr/16319 - מזל אסרף.jpg
+groundtruth: firstName: מזל | lastName: אסרף | location: כב | fatherName: יוסף | jewishDeathDay: ח | jewishDeathMonth: חשון | jewishDeathYear: תשיא | epitaph: אשתי ואמנו היקרה
+
+image: arabic gravestones/Sheikh Badr/16320 - רבקה חיימסון.jpg
+groundtruth: firstName: רבקה | lastName: חיימסון | location: חלקה כט | fatherName: ר׳ משה | jewishDeathDay: ד | jewishDeathMonth: אייר | jewishDeathYear: תשעז | profession: מרת  | epitaph: ״עוז והדר לבושה ותשחק ליום אחרון״ זכתה להקים דור ישרים מבורך ורבים נודעו בתפילותיה
+
+image: arabic gravestones/Sheikh Badr/16321 - שרה בן גיאת.jpg
+groundtruth: firstName: שרה | lastName: בן גיאת | jewishDeathDay: ד | jewishDeathMonth: אב | jewishDeathYear: תשיא
+
+image: arabic gravestones/Sheikh Badr/16322 - רפאל חמו.jpg
+groundtruth: firstName: רפאל | lastName: חמו | location: כב | fatherName: מכלוף | jewishDeathDay: יט | jewishDeathMonth: תמוז | jewishDeathYear: תשי | epitaph: בעלי ואבינו היקר..
+
+image: arabic gravestones/Sheikh Badr/16323 - רבקה.jpg
+groundtruth: firstName: רבקה | fatherName: זאב | maidenName: הירש | age: 20 | jewishDeathDay: ד | jewishDeathMonth: סיון | jewishDeathYear: תשיא
+
+image: arabic gravestones/Sheikh Badr/16324 - אברהם נחמיאס.jpg
+groundtruth: firstName: אברהם | lastName: נחמיאס | location: כב | fatherName: שלום | age: 16 | jewishDeathDay: יד | jewishDeathMonth: תמוז | jewishDeathYear: תשי | deathCircumstances: נהרג על ידי ערבים | personalMemories: לא נמצאו בגוגל
+
+image: arabic gravestones/Sheikh Badr/16325 - רחל דיזי סיטרוק.jpg
+groundtruth: firstName: רחל דיזי | lastName: סיטרוק | fatherName: משה | jewishDeathDay: ד | jewishDeathMonth: סיון | jewishDeathYear: תשיא
+
+image: arabic gravestones/Sheikh Badr/16326 - פנחס  אברהם.jpg
+groundtruth: firstName: פנחס  | lastName: אברהם | location: חלקה כט | fatherName: יששכר | age: 24 | jewishDeathDay: כא | jewishDeathMonth: טבת | jewishDeathYear: תשיא
+
+image: arabic gravestones/Sheikh Badr/16327 - בילה ברנד.jpg
+groundtruth: firstName: בילה | lastName: ברנד | fatherName: וולף | jewishDeathDay: ד | jewishDeathMonth: סיון | jewishDeathYear: תשיא | locationBirth: פטריה
+
+image: arabic gravestones/Sheikh Badr/16328 - שמחה שמואלוב.jpg
+groundtruth: firstName: שמחה | lastName: שמואלוב | fatherName: שלמה | age: 40 | jewishDeathDay: א | jewishDeathMonth: סיון | jewishDeathYear: תשיא
+
+image: arabic gravestones/Sheikh Badr/16329 - שרה ליפשיץ.jpg
+groundtruth: firstName: שרה | lastName: ליפשיץ | fatherName: יצחק | maidenName: ליב | jewishDeathDay: כח | jewishDeathMonth: אייר | jewishDeathYear: תשיא
+
+image: arabic gravestones/Sheikh Badr/16330 - משה מרגלית.jpg
+groundtruth: firstName: משה | lastName: מרגלית | location: כב | fatherName: אהרון יעקב | age: 52 | jewishDeathDay: יד | jewishDeathMonth: תמוז | jewishDeathYear: תשי
+
+image: arabic gravestones/Sheikh Badr/16331 - דלפינה בונם.jpg
+groundtruth: firstName: דלפינה | lastName: בונם | jewishDeathDay: טו | jewishDeathMonth: אייר | jewishDeathYear: תשיא
+
+image: arabic gravestones/Sheikh Badr/16332 - לונה רוסו.jpg
+groundtruth: firstName: לונה | lastName: רוסו | fatherName: יצחק | motherName: אסתר | maidenName: פסו | jewishDeathDay: יז | jewishDeathMonth: אייר | jewishDeathYear: תשיא
+
+image: arabic gravestones/Sheikh Badr/16333 - משה נחמיה כהן.jpg
+groundtruth: firstName: משה | lastName: נחמיה כהן | location: כב | motherName: בת שבע | jewishDeathDay: יב | jewishDeathMonth: תמוז | jewishDeathYear: תשי | nickname: מוסא | personalMemories: הונצח על ידי קלרה ושמואל חזן
+
+image: arabic gravestones/Sheikh Badr/16334 - רחל סלה.jpg
+groundtruth: firstName: רחל | lastName: סלה | fatherName: שלמה | motherName: עדולה | maidenName: מזרחי | jewishDeathDay: יח | jewishDeathMonth: אייר | jewishDeathYear: תשיא
+
+image: arabic gravestones/Sheikh Badr/16335 - אהרן קפלן.jpg
+groundtruth: firstName: אהרן | lastName: קפלן | fatherName: צבי דב  | jewishDeathDay: י"ד | jewishDeathMonth: תשרי | jewishDeathYear: תש"י | deathCircumstances: מוות מכדור טועה
+
+image: arabic gravestones/Sheikh Badr/16336 - פני קיסלגוף.jpg
+groundtruth: firstName: פני | lastName: קיסלגוף | location: כא | fatherName: צבי | jewishDeathDay: ט | jewishDeathMonth: תמוז | jewishDeathYear: תשי | profession: ד"ר
+
+image: arabic gravestones/Sheikh Badr/16337 - אקדס שמח.jpg
+groundtruth: firstName: אקדס | lastName: שמח | location: חלקה כב | fatherName: דוד | motherName: שרה | jewishDeathDay: י | jewishDeathMonth: סיוון | jewishDeathYear: תשי 
+
+image: arabic gravestones/Sheikh Badr/16338 - דוד פרץ.jpg
+groundtruth: firstName: דוד | lastName: פרץ | fatherName: שבתאי | jewishDeathDay: יז | jewishDeathMonth: סיון | jewishDeathYear: תשי | epitaph: פנ (פה נקבר) דוד פרץ בן שבתאי נפ יז סיון תשי תנצבה
+
+image: arabic gravestones/Sheikh Badr/16339 - יהודה כהן.jpg
+groundtruth: firstName: יהודה | lastName: כהן | location: חלקה כב | fatherName: יוסף | motherName: דבורה | jewishDeathDay: כ  | jewishDeathMonth: סיוון | jewishDeathYear: תשי  | epitaph: איש תם וישר
+
+image: arabic gravestones/Sheikh Badr/16340 - חיים טאובס - טיבור.jpg
+groundtruth: firstName: חיים | lastName: טאובס - טיבור | location: חלקה  | jewishBirthDay: ז | jewishBirthMonth: סיון | jewishBirthYear: תרל"ט | jewishDeathDay: י"א  | jewishDeathMonth: תשרי | jewishDeathYear: תש"י | placeOfDeath: ירושלים
+
+image: arabic gravestones/Sheikh Badr/16341 - יוכבד מזרחי.jpg
+groundtruth: firstName: יוכבד | lastName: מזרחי | location: יט | motherName: שמחה | jewishDeathDay: ד | jewishDeathMonth: כסלו | jewishDeathYear: תשיא | deathCircumstances: פליטת כדור תועה | placeOfDeath: שכונת קטמון ירושלים
+
+image: arabic gravestones/Sheikh Badr/16342 - אלי צפתי.jpg
+groundtruth: firstName: אלי | lastName: צפתי | location: יח | fatherName: ניסים | motherName: רבקה | jewishDeathDay: יח | jewishDeathMonth: אייר | jewishDeathYear: תשי | epitaph: אחינו הילד היקר...
+
+image: arabic gravestones/Sheikh Badr/16343 - שלום מאיר פסל.jpg
+groundtruth: firstName: שלום מאיר | lastName: פסל | location: יט | fatherName: אלימלך ויטנא | jewishDeathDay: א | jewishDeathMonth: סיון | jewishDeathYear: תשי | epitaph: אהבתיך ללא שהכרתיך אחיך יעקב
+
+image: arabic gravestones/Sheikh Badr/16344 - משה בן ישי.jpg
+groundtruth: firstName: משה | lastName: בן ישי | location: חלקה טז  | fatherName: יעקב | motherName: מרים | age: 21 | jewishDeathDay: א | jewishDeathMonth: טבת | jewishDeathYear: תשי  | epitaph: נקטף בדמי ימיו
+
+image: arabic gravestones/Sheikh Badr/16345 - שמעון  בן סימון.jpg
+groundtruth: firstName: שמעון  | lastName: בן סימון | location: חלקה  | jewishDeathDay: י"ז | jewishDeathMonth: אלול | jewishDeathYear: תש"ט | deathCircumstances: נהרג בתאונת דרכים | placeOfDeath: ירושלים
+
+image: arabic gravestones/Sheikh Badr/16346 - יוסף שרביט.jpg
+groundtruth: firstName: יוסף | lastName: שרביט | location: מעל יט | fatherName: ציון | motherName: מרגלית | deathDay: 4 | deathMonth: 7 | deathYear: 1950 | jewishDeathDay: כ | jewishDeathMonth: ניסן | jewishDeathYear: תשי | epitaph: הילד
+
+image: arabic gravestones/Sheikh Badr/16347 - יצחק מאיר הגר.jpg
+groundtruth: firstName: יצחק מאיר | lastName: הגר | location: חלקה ט | fatherName: הרר (הרב רבינו) יוסף דוד זצ״ל | deathTextDay: חי | deathTextMonth: אלול | deathTextYear: תשט | jewishDeathDay: יח | jewishDeathMonth: אלול | jewishDeathYear: תשט | locationBirth: גליציה פולין | profession: רב אבד (אב בית דין) קק (קהל קדישא) רוז'נוב | placeOfDeath: ירושלים | epitaph: פה  (פה נקבר) עטרת ראשנו האי גברא קדישא נצר ממטעי צדיקים גדולים מוהרר (מורנו הרב רבינו) יצחק מאיר הגר זצל (זכר צדיק לברכה) בן הרר (הרב רבינו) יוסף דוד זצל (זכר צדיק לברכה) רב אבד (אב בית דין) קק (קהל קדישא) רוז'נוב גליציה פולין נפטר בירושלים עיהק (עיר הקודש) חי אלול תשט תנצבה
+
+image: arabic gravestones/Sheikh Badr/16348 - אברהם חורושצנסקי.jpg
+groundtruth: firstName: אברהם | lastName: חורושצנסקי | fatherName: מרדכי הלוי | jewishDeathDay: י | jewishDeathMonth: אב | jewishDeathYear: תשמה | nickname: צורלי | secondaryGrave: לזכר אחיו יורל ובנימין שנספו בשואה
+
+image: arabic gravestones/Daburiya/16365 - רסמיה  כראד.jpg
+groundtruth: firstName: רסמיה  | lastName: כראד | fatherName: מחמוד | birthDay: 7 | birthMonth: 1 | birthYear: 1956 | deathDay: 17 | deathMonth: 8 | deathYear: 2009
+
+image: arabic gravestones/Daburiya/16366 - חאלד עזאיזה.jpg
+groundtruth: firstName: חאלד | lastName: עזאיזה | fatherName: וליד | birthDay: 12 | birthMonth: 11 | birthYear: 1960 | deathDay: 8 | deathMonth: 3 | deathYear: 2018 | personalMemories: היה מורה למופת..  המורה לעברית בתיכון דבוריה שממש היה תענוג ללמוד אצלו. חינך דורות על גבי דורות .. الله يرحمه
+
+image: arabic gravestones/Daburiya/16367 - מנסור אכתילאת.jpg
+groundtruth: firstName: מנסור | lastName: אכתילאת | fatherName: אחמד | birthDay: 15 | birthMonth: 3 | birthYear: 1958 | deathDay: 24 | deathMonth: 3 | deathYear: 2018 | personalMemories: מורה למדעים ביסודי היה בגיל אבא שלי מורה חזק מכבד בעל אנרגיה ומוטיבציה . אין כיום הרבה מורים במאפיניו
+
+image: arabic gravestones/Daburiya/16368 - יוסף אבראהים.jpg
+groundtruth: firstName: יוסף | lastName: אבראהים | fatherName: נגיב | birthDay: 13 | birthMonth: 9 | birthYear: 1966 | deathDay: 30 | deathMonth: 4 | deathYear: 2018
+
+image: arabic gravestones/Daburiya/16369 - נג'יה  מסאלחה.jpg
+groundtruth: firstName: נג'יה  | lastName: מסאלחה | fatherName: יוסף | birthYear: 1940 | deathDay: 18 | deathMonth: 9 | deathYear: 2020
+
+image: arabic gravestones/Daburiya/16370 - פהמיה עזאיזה.jpg
+groundtruth: firstName: פהמיה | lastName: עזאיזה | fatherName: אחמד | birthDay: 21 | birthMonth: 11 | birthYear: 1940 | deathDay: 20 | deathMonth: 3 | deathYear: 2020
+
+image: arabic gravestones/Daburiya/16372 - עלי נג'אר.jpg
+groundtruth: firstName: עלי | lastName: נג'אר | fatherName: סאלח | birthDay: 1 | birthMonth: 4 | birthYear: 1945 | deathDay: 1 | deathMonth: 4 | deathYear: 2021
+
+image: arabic gravestones/Daburiya/16373 - מוסטפא יוסף.jpg
+groundtruth: firstName: מוסטפא | lastName: יוסף | fatherName: יוסף | birthDay: 29 | birthMonth: 7 | birthYear: 1934 | deathDay: 1 | deathMonth: 4 | deathYear: 2021
+
+image: arabic gravestones/Daburiya/16375 - סלימאן אבראהים.jpg
+groundtruth: firstName: סלימאן | lastName: אבראהים | fatherName: מוחמד | birthYear: 1943 | deathDay: 28 | deathMonth: 9 | deathYear: 2005
+
+image: arabic gravestones/Daburiya/16376 - עבד אלעזיז  נג'אר.jpg
+groundtruth: firstName: עבד אלעזיז  | lastName: נג'אר | fatherName: סעיד | birthYear: 1940 | deathDay: 11 | deathMonth: 11 | deathYear: 2005
+
+image: arabic gravestones/Daburiya/16377 - סורייה סלים.jpg
+groundtruth: firstName: סורייה | lastName: סלים | fatherName: חאלד | birthYear: 1928 | deathDay: 25 | deathMonth: 1 | deathYear: 2006
+
+image: arabic gravestones/Daburiya/16378 - מוחמד גגיני.jpg
+groundtruth: firstName: מוחמד | lastName: גגיני | fatherName: עפיף | birthDay: 14 | birthMonth: 4 | birthYear: 1989 | deathDay: 30 | deathMonth: 10 | deathYear: 2008
+
+image: arabic gravestones/Daburiya/16379 - חמזה גגיני.jpg
+groundtruth: firstName: חמזה | lastName: גגיני | fatherName: חאלד | birthDay: 31 | birthMonth: 5 | birthYear: 1983 | deathDay: 5 | deathMonth: 1 | deathYear: 2008 | deathCircumstances: תאונת דרכים | personalMemories: חבר ילדות היינו בני אותה כיתה היה אחד מהטובים מבין חבריי אדם צנוע אוהב. נפטר בתאונת דרכים 
+
+image: arabic gravestones/Daburiya/16380 - עבד אללה  שחברי.jpg
+groundtruth: firstName: עבד אללה  | lastName: שחברי | fatherName: אחמד | birthDay: 26 | birthMonth: 11 | birthYear: 1945 | deathDay: 28 | deathMonth: 1 | deathYear: 2008
+
+image: arabic gravestones/Daburiya/16381 - אחמד אבו סובייה.jpg
+groundtruth: firstName: אחמד | lastName: אבו סובייה | fatherName: מוסטפא | birthYear: 1916 | deathDay: 7 | deathMonth: 7 | deathYear: 2009
+
+image: arabic gravestones/Daburiya/16382 - פדל מסאלחה.jpg
+groundtruth: firstName: פדל | lastName: מסאלחה | fatherName: נאג'י | birthYear: 1928 | deathDay: 21 | deathMonth: 6 | deathYear: 2010
+
+image: arabic gravestones/Daburiya/16383 - סאמי אכתילאת.jpg
+groundtruth: firstName: סאמי | lastName: אכתילאת | fatherName: תופיק | birthDay: 21 | birthMonth: 7 | birthYear: 1998 | deathDay: 21 | deathMonth: 10 | deathYear: 2016
+
+image: arabic gravestones/Daburiya/16384 - פוזיה יוסף.jpg
+groundtruth: firstName: פוזיה | lastName: יוסף | fatherName: אסעד | birthDay: 1 | birthMonth: 1 | birthYear: 1936 | deathDay: 28 | deathMonth: 8 | deathYear: 2016
+
+image: arabic gravestones/Daburiya/16386 - מוחמד עזאיזה.jpg
+groundtruth: firstName: מוחמד | lastName: עזאיזה | fatherName: פהד | birthDay: 12 | birthMonth: 12 | birthYear: 1950 | deathDay: 31 | deathMonth: 5 | deathYear: 2011
+
+image: arabic gravestones/Daburiya/16387 - מוחמד אטרש.jpg
+groundtruth: firstName: מוחמד | lastName: אטרש | fatherName: סלימאן | birthYear: 1911 | deathDay: 24 | deathMonth: 4 | deathYear: 1992
+
+image: arabic gravestones/Daburiya/16388 - יוסף דאווד.jpg
+groundtruth: firstName: יוסף | lastName: דאווד | fatherName: יאסין | birthYear: 1912 | deathDay: 16 | deathMonth: 10 | deathYear: 2002
+
+image: arabic gravestones/Daburiya/16389 - אמינה מסאלחה.jpg
+groundtruth: firstName: אמינה | lastName: מסאלחה | fatherName: מוחמד | birthYear: 1928 | deathDay: 29 | deathMonth: 2 | deathYear: 2004
+
+image: arabic gravestones/Daburiya/16390 - חלימה סעדי.jpg
+groundtruth: firstName: חלימה | lastName: סעדי | fatherName: סלימאן | birthYear: 1920 | deathDay: 11 | deathMonth: 8 | deathYear: 2004
+
+image: arabic gravestones/Daburiya/16391 - חוסין גגיני.jpg
+groundtruth: firstName: חוסין | lastName: גגיני | fatherName: עבד אלחמיד | birthYear: 1941 | deathDay: 30 | deathMonth: 6 | deathYear: 2015
+
+image: arabic gravestones/Daburiya/16394 - חמדה קאסם.jpg
+groundtruth: firstName: חמדה | lastName: קאסם | fatherName: מוחמד | birthYear: 1923 | deathDay: 25 | deathMonth: 5 | deathYear: 2012 | personalMemories: סבתא שלי الله يرحمها. מאוד אוהב אותה... גדלתי אצלה אישה מדהימה עם הרבה חום ואהבה.. מתגעגע לחיוך ולחיבוק שלה
+
+image: arabic gravestones/Daburiya/16395 - עווד ארשיד.jpg
+groundtruth: firstName: עווד | lastName: ארשיד | birthYear: 1923 | deathDay: 28 | deathMonth: 12 | deathYear: 2012
+
+image: arabic gravestones/Daburiya/16396 - פאטמה עדנאן.jpg
+groundtruth: firstName: פאטמה | lastName: עדנאן | fatherName: עלי | birthYear: 1918 | deathDay: 12 | deathMonth: 3 | deathYear: 2012
+
+image: arabic gravestones/Daburiya/16397 - לוטפיה סחניני.jpg
+groundtruth: firstName: לוטפיה | lastName: סחניני | fatherName: אחמד | birthYear: 1939 | deathDay: 23 | deathMonth: 9 | deathYear: 2013
+
+image: arabic gravestones/Daburiya/16399 - נג'יה  קאסם.jpg
+groundtruth: firstName: נג'יה  | lastName: קאסם | fatherName: חסן | birthYear: 1948 | deathDay: 18 | deathMonth: 9 | deathYear: 2013 | personalMemories: דודה מצד האמא וגם כן אשתו של דוד שלי מצד האב גם כן שכנה קרובה מאוד אהבתי אותה الله يرحمها
+
+image: arabic gravestones/Daburiya/16400 - עאאישה אבו סובייה.jpg
+groundtruth: firstName: עאאישה | lastName: אבו סובייה | fatherName: מחמוד | birthDay: 28 | birthMonth: 2 | birthYear: 1954 | deathDay: 12 | deathMonth: 11 | deathYear: 2017
+
+image: arabic gravestones/Daburiya/16401 - חמדה אטרש.jpg
+groundtruth: firstName: חמדה | lastName: אטרש | fatherName: אחמד | birthYear: 1941 | deathDay: 18 | deathMonth: 10 | deathYear: 2017
+
+image: arabic gravestones/Daburiya/16403 - אמינה סמועי.jpg
+groundtruth: firstName: אמינה | lastName: סמועי | fatherName: סלים | birthDay: 7 | birthMonth: 4 | birthYear: 1946 | deathDay: 19 | deathMonth: 12 | deathYear: 2017
+
+image: arabic gravestones/Daburiya/16690 - אבראהים אבו סביה.jpeg
+groundtruth: firstName: אבראהים | lastName: אבו סביה  | fatherName: עלי | age: 76 | birthDay: 30 | birthMonth: 8 | birthYear: 1941 | deathDay: 25 | deathMonth: 12 | deathYear: 2017 | nickname: אבו מהנא
+
+image: arabic gravestones/Daburiya/16693 - נזאר קנואת.jpeg
+groundtruth: firstName: נזאר | lastName: קנואת | age: 43 | birthDay: 15 | birthMonth: 4 | birthYear: 1974 | deathDay: 29 | deathMonth: 11 | deathYear: 2017
+
+image: arabic gravestones/Daburiya/16695 - עאישה אבו סביה.jpeg
+groundtruth: firstName: עאישה | lastName: אבו סביה | fatherName: מחמוד | age: 63 | birthDay: 28 | birthMonth: 2 | birthYear: 1954 | deathDay: 12 | deathMonth: 11 | deathYear: 2017
+
+image: arabic gravestones/Daburiya/16697 - עבדאלקרים אברהים.jpeg
+groundtruth: firstName: עבדאלקרים | lastName: אברהים | birthDay: 6 | birthMonth: 9 | birthYear: 1965
+
+image: arabic gravestones/Daburiya/16700 - נגיב סכניני.jpeg
+groundtruth: firstName: נגיב | lastName: סכניני | fatherName: מוסטפא | age: 83 | birthDay: 5 | birthMonth: 8 | birthYear: 1934 | deathDay: 26 | deathMonth: 7 | deathYear: 2017
+
+image: arabic gravestones/Daburiya/16703 - סלים עזאיזה.jpeg
+groundtruth: firstName: סלים | lastName: עזאיזה  | fatherName: מחמד | age: 66 | birthDay: 6 | birthMonth: 2 | birthYear: 1951 | deathDay: 7 | deathMonth: 8 | deathYear: 2017 | nickname: אבו גלאל
+
+image: arabic gravestones/Daburiya/16706 - מחמד בכאר.jpeg
+groundtruth: firstName: מחמד | lastName: בכאר | fatherName: ערפאן | age: 15 | birthDay: 7 | birthMonth: 4 | birthYear: 2000 | deathDay: 13 | deathMonth: 10 | deathYear: 2015
+
+image: arabic gravestones/Daburiya/16709 - עפיף גגיני.jpeg
+groundtruth: firstName: עפיף | lastName: גגיני | fatherName: תופיק | age: 55 | birthDay: 16 | birthMonth: 12 | birthYear: 1960 | deathDay: 5 | deathMonth: 12 | deathYear: 2015 | nickname: אבו מעתז
+
+image: arabic gravestones/Daburiya/16710 - סאמי אקתילאת.jpeg
+groundtruth: firstName: סאמי | lastName: אקתילאת | fatherName: תופעק | age: 18 | birthDay: 21 | birthMonth: 7 | birthYear: 1998 | deathDay: 21 | deathMonth: 10 | deathYear: 2016
+
+image: arabic gravestones/Daburiya/16711 - גמיל מסאלחה.jpeg
+groundtruth: firstName: גמיל | lastName: מסאלחה | fatherName: חסין | age: 79 | birthDay: 2 | birthMonth: 12 | birthYear: 1937 | deathDay: 25 | deathMonth: 2 | deathYear: 2012 | nickname: אבו סלאח
+
+image: arabic gravestones/Daburiya/16760 - חאלד ראשד.jpeg
+groundtruth: firstName: חאלד | lastName: ראשד | fatherName: אחמד | age: 73 | birthYear: 1939 | deathDay: 4 | deathMonth: 3 | deathYear: 2012
+
+image: arabic gravestones/Daburiya/16760_2 - חאלד ראשד.jpg
+groundtruth: firstName: חאלד | lastName: ראשד | fatherName: אחמד | age: 73 | birthYear: 1939 | deathDay: 4 | deathMonth: 3 | deathYear: 2012
+
+image: arabic gravestones/Daburiya/16761 - חסין חגיני.jpeg
+groundtruth: firstName: חסין | lastName: חגיני | fatherName: עבד אלחמיד | age: 74 | birthYear: 1941 | deathDay: 30 | deathMonth: 6 | deathYear: 2015
+
+image: arabic gravestones/Beit Jann/16404 - וסים קבלאן.jpg
+groundtruth: firstName: וסים | lastName: קבלאן  | fatherName: עאדל | motherName: חזראן  | age: 23 | birthDay: 18 | birthMonth: 12 | birthYear: 1980 | deathDay: 21 | deathMonth: 6 | deathYear: 2003 | locationBirth: בית גן  | paintingOrSculptures: פסל הצבא הישראלי
+
+image: arabic gravestones/Beit Jann/16419 - ואסים קבלאן.jpg
+groundtruth: firstName: ואסים | lastName: קבלאן  | fatherName: עאדל  | motherName: חזראן  | age: 23 | birthDay: 18 | birthMonth: 12 | birthYear: 1980 | deathDay: 21 | deathMonth: 6 | deathYear: 2003 | deathCircumstances: נפל בעת מילוי תפקידו
+
+image: arabic gravestones/Beit Jann/16420 - סעיד קבלאן.jpg
+groundtruth: firstName: סעיד | lastName: קבלאן  | fatherName: עלי  | motherName: תמימה  | age: 49 | birthDay: 26 | birthMonth: 1 | birthYear: 1954 | deathDay: 10 | deathMonth: 8 | deathYear: 2003 | deathCircumstances: נפל בעת מילוי תפקידו
+
+image: arabic gravestones/Beit Jann/16424 - ואפי מסעוד.jpg
+groundtruth: firstName: ואפי | lastName: מסעוד  | fatherName: גמאל  | motherName: זליחה  | age: 23 | birthDay: 28 | birthMonth: 6 | birthYear: 1979 | deathDay: 17 | deathMonth: 3 | deathYear: 2002 | locationBirth: נפתר בעת שירותו | symbols: סמל של משרטה 
+
+image: arabic gravestones/Beit Jann/16425 - מחמד דבור.jpg
+groundtruth: firstName: מחמד | lastName: דבור  | fatherName: עקאב | motherName:  מדלליה  | age: 25 | deathDay: 11 | deathMonth: 7 | deathYear: 1962 | deathCircumstances: נפל בעת מילוי תפקידו | symbols: צבא ההגנה לישראל
+
+image: arabic gravestones/Beit Jann/16507 - סאלח טאפש.jpg
+groundtruth: firstName: סאלח | lastName: טאפש  | fatherName: קאסם  | motherName: עידה | age: 21 | birthDay: 1 | birthMonth: 3 | birthYear: 1971 | deathDay: 6 | deathMonth: 4 | deathYear: 1992 | locationBirth: בית גן  | deathCircumstances: נפל בפעילות מבצעית בלבנון | paintingOrSculptures: צבא ההגנה לישראל
+
+image: arabic gravestones/Beit Jann/16508 - סאלח זידאן.jpg
+groundtruth: firstName: סאלח | lastName: זידאן  | fatherName: כמאל  | motherName: סלמה  | age: 24 | birthDay: 8 | birthMonth: 9 | birthYear: 1972 | deathDay: 20 | deathMonth: 3 | deathYear: 1996 | locationBirth: בית גן  | deathCircumstances: נפל בקרב בלבנון | profession: לבנון  | paintingOrSculptures: פסל צבא ההגנה לישראל
+
+image: arabic gravestones/Beit Jann/16509 - סלמאן סלאלחה.jpg
+groundtruth: firstName: סלמאן | lastName: סלאלחה  | fatherName: ח׳זאעי  | motherName: פאטמה  | age: 49 | birthDay: 1 | birthMonth: 8 | birthYear: 1961 | deathDay: 23 | deathMonth: 7 | deathYear: 2010 | locationBirth: בית גן  | deathCircumstances: נפל בעת מילוי תפקידו
+
+image: arabic gravestones/Beit Jann/16510 - נזאר חרב.jpg
+groundtruth: firstName: נזאר | lastName: חרב  | fatherName: פריד  | motherName: הנא  | birthDay: 1 | birthMonth: 8 | birthYear: 1970 | deathDay: 27 | deathMonth: 8 | deathYear: 2007 | locationBirth: בית גן  | deathCircumstances: נפל בעת מילוי תפקידו
+
+image: arabic gravestones/Beit Jann/16511 - ראאד גאנם.jpg
+groundtruth: firstName: ראאד | lastName: גאנם  | fatherName: אסעד  | motherName: הנא  | age: 34 | birthDay: 12 | birthMonth: 12 | birthYear: 1974 | deathDay: 24 | deathMonth: 6 | deathYear: 2008 | locationBirth: בית גן  | deathCircumstances: נפל בעת מילוי תפקידו
+
+image: arabic gravestones/Beit Jann/16512 - אשרף קאזמל.jpg
+groundtruth: firstName: אשרף | lastName: קאזמל  | fatherName: נזיר  | motherName: ג׳דעה  | age: 26 | birthDay: 15 | birthMonth: 10 | birthYear: 1982 | deathDay: 6 | deathMonth: 12 | deathYear: 2008 | locationBirth: בית גן  | deathCircumstances: נפל בעת מילוי תפקידו
+
+image: arabic gravestones/Beit Jann/16513 - עאדל טאפש.jpg
+groundtruth: firstName: עאדל | lastName: טאפש  | fatherName: פרחאן  | motherName: עפיפה  | age: 33 | birthDay: 1 | birthMonth: 5 | birthYear: 1977 | deathDay: 2 | deathMonth: 12 | deathYear: 2010 | locationBirth: בית גן  | deathCircumstances: נפל בפעילות מבצעית באירוע השרפה בכרמל | paintingOrSculptures: סמל של שירות בתי הסוהר 
+
+image: arabic gravestones/Beit Jann/16514 - סאלח חמוד.jpg
+groundtruth: firstName: סאלח | lastName: חמוד  | fatherName: מוחמד  | motherName: תמימה  | age: 38 | birthDay: 10 | birthMonth: 6 | birthYear: 1976 | deathDay: 26 | deathMonth: 10 | deathYear: 2014 | locationBirth: בית גן | deathCircumstances: נפל בעת מילוי תפקידו | paintingOrSculptures: פסל צבא ההגנה לישראל
+
+image: arabic gravestones/Beit Jann/16515 - ג׳דעאן  אסעד.jpg
+groundtruth: firstName: ג׳דעאן  | lastName: אסעד | fatherName: סעיד  | motherName: ליא  | age: 39 | birthDay: 18 | birthMonth: 12 | birthYear: 1976 | deathDay: 5 | deathMonth: 11 | deathYear: 2014 | locationBirth: בית ג'ן | deathCircumstances: נפל בפיגוע חבלני בירושלים | profession: רפק | placeOfDeath: ירושלים | symbols: סמל משטרת ישראל דרגת רפק מספר 1107663
+
+image: arabic gravestones/Beit Jann/16516 - חוסאם טאפש.jpg
+groundtruth: firstName: חוסאם | lastName: טאפש  | fatherName: עבדאללה | motherName: חזנה  | age: 24 | birthDay: 11 | birthMonth: 2 | birthYear: 1992 | deathDay: 17 | deathMonth: 7 | deathYear: 2016 | locationBirth: בית גן  | deathCircumstances: נפל בפעילות מבצעית | paintingOrSculptures: פסל צבא ההגנה לישראל | personalMemories: שירת בשירות מילואים בהר החרמון במהלך משמרת השמירה שלו היתפוצץ רימון בעימדת השמירה אשר גרם למותו עם המידי השאיר מאחורב אח נוסף ושלוש אחיות וזוג הורים.
+
+image: arabic gravestones/Beit Jann/16517 - מחמד חרב.jpg
+groundtruth: firstName: מחמד | lastName: חרב | fatherName: סעיד  | motherName: נעאים  | age: 40 | birthDay: 26 | birthMonth: 1 | birthYear: 1974 | deathDay: 11 | deathMonth: 11 | deathYear: 2014 | locationBirth: בית גן | deathCircumstances:  נפל בעת שירותו | paintingOrSculptures: פסל שירות בתי הסוהר
+
+image: arabic gravestones/Beit Jann/16518 - אימן אבו חיה.jpg
+groundtruth: firstName: אימן | lastName: אבו חיה  | fatherName: מחמד  | motherName: סמיה  | birthDay: 8 | birthMonth: 11 | birthYear: 1979 | deathDay: 17 | deathMonth: 11 | deathYear: 2000 | locationBirth: בית גן  | deathCircumstances: נפל בעת מילוי תפקידו | paintingOrSculptures: פסל צבא ההגנה לישראל
+
+image: arabic gravestones/Beit Jann/16519 - מדחת  יוסף.jpg
+groundtruth: firstName: מדחת  | lastName: יוסף  | fatherName: סלמאן | motherName: פרחה  | age: 20 | birthDay: 5 | birthMonth: 1 | birthYear: 1981 | deathDay: 1 | deathMonth: 10 | deathYear: 2000 | locationBirth: בית גן | deathCircumstances: נפל בקרב בקבר יוסף | paintingOrSculptures: פסל של משמר הגבול  | personalMemories: היה חיל במשמר הגבול ששירת במג״ב באוקטובר 2000 היה יחד עם קבוצה קטנה של חיילי מג״ב בקבר יוסף בשכם נפגע מכדור בבית החזה ולא היתה אפשרות לחלץ אותו על ידי הצבה כתוצאה מדימום נהרג במקום.
+
+image: arabic gravestones/Beit Jann/16520 - אימן קיס.jpg
+groundtruth: firstName: אימן | lastName: קיס  | fatherName: סעיד  | motherName: עפיפה  | age: 27 | birthDay: 30 | birthMonth: 4 | birthYear: 1973 | deathDay: 17 | deathMonth: 9 | deathYear: 2000 | locationBirth: בית גן | deathCircumstances: נפל בעת מילוי תפקידו | paintingOrSculptures: פסל צבא ההגנה לישראל
+
+image: arabic gravestones/Beit Jann/16521 - ג׳מאל סלאלחה.jpg
+groundtruth: firstName: ג׳מאל | lastName: סלאלחה | fatherName: מחמוד | motherName: בדיעה  | deathDay: 18 | deathMonth: 10 | deathYear: 1958 | locationBirth: בית גן | deathCircumstances: נפל בעת מילוי תפקידו | paintingOrSculptures: פסל צבא ההגנה לישראל
+
+image: arabic gravestones/Beit Jann/16522 - פרג גאנים.jpg
+groundtruth: firstName: פרג | lastName: גאנים  | fatherName: נסיב  | motherName: ח׳זנה  | age: 24 | birthDay: 25 | birthMonth: 3 | birthYear: 1975 | deathDay: 30 | deathMonth: 10 | deathYear: 1999 | locationBirth: בית גן | deathCircumstances: נפל בעת מילוי תפקידו | paintingOrSculptures: פסל צבא ההגנה לישראל
+
+image: arabic gravestones/Beit Jann/16523 - חוסיין  אבו סאלח.jpg
+groundtruth: firstName: חוסיין  | lastName: אבו סאלח | fatherName: פאיז  | motherName: עפיפה | age: 20 | birthDay: 3 | birthMonth: 11 | birthYear: 1957 | deathDay: 21 | deathMonth: 1 | deathYear: 1978 | locationBirth: בית גן | deathCircumstances: נפל בעת מילוי תפקידו | paintingOrSculptures: פסל צבא ההגנה לישראל
+
+image: arabic gravestones/Beit Jann/16524 - אחמד מלאלחה.jpg
+groundtruth: firstName: אחמד | lastName: מלאלחה  | fatherName: יוסף  | motherName: רדא  | age: 21 | birthDay: 8 | birthMonth: 8 | birthYear: 1947 | deathDay: 12 | deathMonth: 1 | deathYear: 1969 | locationBirth: בית גן | deathCircumstances: נפל בעת מילוי תפקידו | paintingOrSculptures: פסל צבא ההגנה לישראל
+
+image: arabic gravestones/Beit Jann/16525 - עלי  קיס.jpg
+groundtruth: firstName: עלי  | lastName: קיס  | fatherName: פארס  | motherName: נאיפה  | age: 20 | birthDay: 27 | birthMonth: 12 | birthYear: 1972 | deathDay: 12 | deathMonth: 11 | deathYear: 1992 | locationBirth: בית גן | deathCircumstances: נפל בקרב בלבנון | paintingOrSculptures: פסל צבא ההגנה לישראל
+
+image: arabic gravestones/Beit Jann/16527 - מהדי  חטיב.jpg
+groundtruth: firstName: מהדי  | lastName: חטיב  | fatherName: נאיף  | motherName: זהרה  | age: 21 | birthDay: 2 | birthMonth: 6 | birthYear: 1976 | deathDay: 18 | deathMonth: 10 | deathYear: 1997 | locationBirth: בית גן | deathCircumstances: נפל בקרב בלבנון | placeOfDeath: לבנון | paintingOrSculptures: פסל צבא ההגנה לישראל
+
+image: arabic gravestones/Beit Jann/16528 - פאדי  קזמאל.jpg
+groundtruth: firstName: פאדי  | lastName: קזמאל  | fatherName: מג׳יד  | motherName: שהרבאן | age: 20 | birthDay: 20 | birthMonth: 9 | birthYear: 1977 | deathDay: 4 | deathMonth: 2 | deathYear: 1997 | locationBirth: בית גן | deathCircumstances: נפל בדרכו לפעילות מבצעית בלבנון באסון המסוקים בשאר ישוב  | placeOfDeath: שאר ישוב | paintingOrSculptures: פסל צבא ההגנה לישראל | personalMemories: חיל צהל ששירת בלבנון שחזר ליחדה יחד עם עוד חיילים נוספין הטיסו אותם בשני מסוקי יסעור התנגשו אחד לשני מעל הישוב מזרחית לקרית שמונה שנקרה שאר ישוב ונהרג יחד עם עוד כשבעים חיילים נוספים.
+
+image: arabic gravestones/Beit Jann/16529 - פדאא נפאע.jpg
+groundtruth: firstName: פדאא | lastName: נפאע | fatherName: מחמד  | motherName: נדא  | age: 21 | birthDay: 26 | birthMonth: 6 | birthYear: 1973 | deathDay: 23 | deathMonth: 6 | deathYear: 1994 | locationBirth: בית גן  | deathCircumstances: נפל בעת מילוי תפקידו | paintingOrSculptures: פסל צבא ההגנה לישראל
+
+image: arabic gravestones/Beit Jann/16530 - נאיף  קרדאב.jpg
+groundtruth: firstName: נאיף  | lastName: קרדאב  | fatherName: האני  | motherName: רחאני  | age: 19 | deathDay: 25 | deathMonth: 9 | deathYear: 1975 | locationBirth: בית גן | deathCircumstances: נפל בעת מילוי תפקידו | paintingOrSculptures: פסל צבא ההגנה לישראל
+
+image: arabic gravestones/Beit Jann/16531 - גמאל פארס.jpg
+groundtruth: firstName: גמאל | lastName: פארס | fatherName: נאיף | motherName: תופחה  | age: 30 | deathDay: 4 | deathMonth: 11 | deathYear: 1983 | locationBirth: בית גן | deathCircumstances: נפל בקרב בלבנון  | paintingOrSculptures: פסל משמר הגבול
+
+image: arabic gravestones/Beit Jann/16533 - פואד  סעד.jpg
+groundtruth: firstName: פואד  | lastName: סעד
+
+image: arabic gravestones/Beit Jann/16534 - רביח  פארס.jpg
+groundtruth: firstName: רביח  | lastName: פארס  | fatherName: אחמד | motherName: זמורד | age: 30 | deathDay: 11 | deathMonth: 11 | deathYear: 1982 | locationBirth: בית גן נפל בעת מילוי תפקידו במבצע שלום הגליל | paintingOrSculptures: פסל משמר הגבול
+
+image: arabic gravestones/Beit Jann/16536 - סעיד קורדאב.jpg
+groundtruth: firstName: סעיד | lastName: קורדאב  | fatherName: סולימאן | motherName: חסן  | age: 24 | deathDay: 26 | deathMonth: 4 | deathYear: 1983 | locationBirth: בית גן | deathCircumstances: נפל בעת מילוי תפקידו | paintingOrSculptures: פסל משמר הגבול
+
+image: arabic gravestones/Beit Jann/16537 - פאיז אבו חיה.jpg
+groundtruth: firstName: פאיז | lastName: אבו חיה | fatherName: סאלח | motherName: חזנה | age: 38 | deathDay: 26 | deathMonth: 10 | deathYear: 1983 | locationBirth: בית גן | deathCircumstances: נפל בעת שירותו | paintingOrSculptures: פסל משמר הגבול | personalMemories: תושב בית גן עבד כאיש קבע במשמר הגבול, ואב לשני בנים ושתי בנות חזר ליחידתו ומת מדום לב.
+
+image: arabic gravestones/Beit Jann/16538 - מוחמד נפאע.jpg
+groundtruth: firstName: מוחמד | lastName: נפאע | fatherName: סאלח | motherName: סעדה | age: 31 | deathDay: 4 | deathMonth: 11 | deathYear: 1983 | locationBirth: בית גן | deathCircumstances: נפל בקרב בלבנון במבצע שלום בגליל  | paintingOrSculptures: פסל משמר הגבול | personalMemories: נולד בכפר בית גן במשפחה דתית עניה למד בבית ספר יסודי בכפר כשהגיע לגיל שירות צבאי התגיס למג״ב לאחר מכן המשיך בשירות קבע כדי לפרנס את המשפחה ואת ההורים היה בן יחיד ובלחמת לבנון הראשונה שירת בעיר צור ובשנת 1983 נהרג בפיצוץ מכונית תופת שגרמה לקריסת בנין מפקדת משמר הגבול.
+
+image: arabic gravestones/Beit Jann/16551 - גאלב  מוניר אבו מנסור.jpg
+groundtruth: firstName: גאלב  | lastName: מוניר אבו מנסור  | fatherName: סאלח  | motherName: כוכאב  | age: 32 | birthDay: 1 | birthMonth: 1 | birthYear: 1951 | deathDay: 4 | deathMonth: 11 | deathYear: 1983 | locationBirth: בית גן  | deathCircumstances: נפל בקרב בלבנון במבצע שלום הגליל
+
+image: arabic gravestones/Beit Jann/16552 - פריד  קזמאל.jpg
+groundtruth: firstName: פריד  | lastName: קזמאל  | fatherName: מחמוד  | motherName: נג׳יבה  | age: 42 | deathDay: 4 | deathMonth: 11 | deathYear: 1983
+
+image: arabic gravestones/Beit Jann/16553 - רוקן  חטיב זוהדי.jpg
+groundtruth: firstName: רוקן  | lastName: חטיב זוהדי  | fatherName: אברהים  | motherName: בדיעה  | age: 19 | deathDay: 10 | deathMonth: 3 | deathYear: 1985 | locationBirth: בית ג'אן | deathCircumstances: נפל בקרב בלבנון במבצע שלום הגליל | profession: רבט | paintingOrSculptures: פסל צבא ההגנה לישראל, אבן "יזכור" | symbols: סמל צהל דרגת רבט עם מספר 3781004
+
+image: arabic gravestones/Beit Jann/16617 - פואד זידאן.jpg
+groundtruth: firstName: פואד | lastName: זידאן  | fatherName: כמאל  | motherName: סלמה  | age: 18 | birthDay: 24 | birthMonth: 7 | birthYear: 1968 | deathDay: 6 | deathMonth: 1 | deathYear: 1987 | locationBirth: בית ג'אן | deathCircumstances: נפל בעת שירותו  | paintingOrSculptures: צבא הגנה לישראל
+
+image: arabic gravestones/Beit Jann/16618 - אנור סויד.jpg
+groundtruth: firstName: אנור | lastName: סויד  | fatherName: נסיב  | motherName: זליחה  | age: 23 | deathDay: 27 | deathMonth: 2 | deathYear: 1988 | locationBirth: בית גן  | deathCircumstances: נפל בעת שירותו | paintingOrSculptures: פסל צבא ההגנה לישראל
+
+image: arabic gravestones/Beit Jann/16619 - כמאל פארס.jpg
+groundtruth: firstName: כמאל | lastName: פארס  | fatherName: עבדאללה | motherName: סדיקה  | age: 32 | deathDay: 8 | deathMonth: 11 | deathYear: 1990 | locationBirth: בית גן | deathCircumstances: נפל בעת מילוי תפקידו | paintingOrSculptures: פסל צבא ההגנה לישראל 
+
+image: arabic gravestones/Beit Jann/16620 - מוחמד קבלאן.jpg
+groundtruth: firstName: מוחמד | lastName: קבלאן  | fatherName: מוניר  | motherName: בדיעה  | age: 21 | birthDay: 24 | birthMonth: 11 | birthYear: 1971 | deathDay: 17 | deathMonth: 2 | deathYear: 1993 | locationBirth: בית גן  | deathCircumstances: נפל בעת שירותו | paintingOrSculptures: צבא ההגנה לישראל
+
+image: arabic gravestones/Beit Jann/16621 - חאתם חרב.jpg
+groundtruth: firstName: חאתם | lastName: חרב  | fatherName: סאלח  | motherName: עפיפה  | age: 19 | deathDay: 28 | deathMonth: 10 | deathYear: 1990 | locationBirth: בית גן | deathCircumstances: נפל בעת מילוי תפקידו | paintingOrSculptures: צבא ההגנה לישראל | personalMemories:  נולד בבית גן שירת ביחדה צבאית באיזור צומת גולני וככל הנראה נכטף על ידי כנופיה נעדר למספר ימים וממצה מת באיזור שבו שירת ב 1990.
+
+image: arabic gravestones/Beit Jann/16622 - אמין חלבי.jpg
+groundtruth: firstName: אמין | lastName: חלבי  | fatherName: מוחמד  | motherName: רפיקה  | age: 18 | birthDay: 12 | birthMonth: 8 | birthYear: 1959 | deathDay: 21 | deathMonth: 8 | deathYear: 1977 | locationBirth: בית גן  | deathCircumstances: נפל בעת שירותו | paintingOrSculptures: פסל צבא ההגנה לישראל
+
+image: arabic gravestones/Beit Jann/16623 - סמיר אסעד.jpg
+groundtruth: firstName: סמיר | lastName: אסעד  | fatherName: מוחמד  | motherName: עפיפה  | age: 30 | birthDay: 1 | birthMonth: 3 | birthYear: 1961 | deathDay: 3 | deathMonth: 4 | deathYear: 1983 | locationBirth: בית גן | deathCircumstances: נפל בעת שיביו בלבנון והובוא לקבורה בבית גן 13/9/1991 | paintingOrSculptures: פסל צבא ההגנה לישראל
+
+image: arabic gravestones/Beit Jann/16626 - חמד חטיב.jpg
+groundtruth: firstName: חמד | lastName: חטיב  | fatherName: גאבר  | motherName: סאפיה  | age: 26 | deathDay: 11 | deathMonth: 4 | deathYear: 1983 | locationBirth: בית גן | deathCircumstances: נפל בקרב בלבנון במבצע שלום הגליל | paintingOrSculptures: פסל משמר הגבול
+
+image: arabic gravestones/Beit Jann/16627 - ויסאם קזמאל.jpg
+groundtruth: firstName: ויסאם | lastName: קזמאל  | fatherName: ווג׳יה  | motherName: זהור  | age: 20 | birthDay: 3 | birthMonth: 1 | birthYear: 1977 | deathDay: 7 | deathMonth: 7 | deathYear: 1997 | locationBirth: בית גן  | deathCircumstances: נפל בעת שירותו | paintingOrSculptures: פסל צבא ההגנה לישראל
+
+image: arabic gravestones/Beit Jann/16630 - חסן סעד.jpg
+groundtruth: firstName: חסן | lastName: סעד  | fatherName: סאלח  | motherName: נורה  | age: 22 | birthDay: 19 | birthMonth: 6 | birthYear: 1961 | deathDay: 24 | deathMonth: 1 | deathYear: 1983 | locationBirth: בית גן  | deathCircumstances: נפל בעת שירותו | paintingOrSculptures: פסל צבא ההגנה לישראל
+
+image: arabic gravestones/Beit Jann/16633 - סמיר דיב.jpg
+groundtruth: firstName: סמיר | lastName: דיב  | fatherName: חסין  | motherName: נורה | age: 22 | birthDay: 5 | birthMonth: 9 | birthYear: 1960 | deathDay: 11 | deathMonth: 11 | deathYear: 1982 | deathCircumstances: נפל בעת מילוי תפקידו | paintingOrSculptures: פסל צבא ההגנה לישראל
+
+image: arabic gravestones/Beit Jann/16635 - סעיד קבלאן.jpg
+groundtruth: firstName: סעיד | lastName: קבלאן  | fatherName: חוסיין  | motherName: פאטמה  | age: 54 | birthDay: 14 | birthMonth: 6 | birthYear: 1934 | deathDay: 7 | deathMonth: 3 | deathYear: 1989 | deathCircumstances: נפל בעת שירותו
+
+image: arabic gravestones/Beit Jann/16635_2 - סעיד קבלאן.jpg
+groundtruth: firstName: סעיד | lastName: קבלאן  | fatherName: חוסיין  | motherName: פאטמה  | age: 54 | birthDay: 14 | birthMonth: 6 | birthYear: 1934 | deathDay: 7 | deathMonth: 3 | deathYear: 1989 | deathCircumstances: נפל בעת שירותו
+
+image: arabic gravestones/Beit Jann/16637 - נור אלדין מחמוד.jpg
+groundtruth: firstName: נור אלדין | lastName: מחמוד  | fatherName: סולימאן | motherName: זינה  | age: 21 | birthDay: 5 | birthMonth: 8 | birthYear: 1931 | deathDay: 6 | deathMonth: 4 | deathYear: 1952 | deathCircumstances: נפל בקרב | paintingOrSculptures: פסל צבא ההגנה לישראל
+
+image: arabic gravestones/Beit Jann/16639 - סאלח מנסור.jpg
+groundtruth: firstName: סאלח | lastName: מנסור  | fatherName: חסן  | motherName: חזנה  | age: 52 | birthDay: 1 | birthMonth: 1 | birthYear: 1928 | deathDay: 3 | deathMonth: 2 | deathYear: 1980 | deathCircumstances: נפל בעת שירותו 
+
+image: arabic gravestones/Beit Jann/16641 - אוסמה  דבור.jpg
+groundtruth: firstName: אוסמה  | lastName: דבור | fatherName: נג׳יב  | motherName: נאיפה  | age: 18 | birthDay: 15 | birthMonth: 7 | birthYear: 1971 | deathDay: 12 | deathMonth: 6 | deathYear: 1990 | deathCircumstances: נפל בעת מילוי תפקידו | paintingOrSculptures: פסל צבא ההגנה לישראל
+
+image: arabic gravestones/Beit Jann/16644 - טופאן  ספדי.jpg
+groundtruth: firstName: טופאן  | lastName: ספדי  | fatherName: מחמד  | motherName: שהרבאן | age: 19 | birthDay: 20 | birthMonth: 10 | birthYear: 1963 | deathDay: 19 | deathMonth: 8 | deathYear: 1982 | deathCircumstances: נפל במבצע שלום הגליל | paintingOrSculptures: פסל צבא ההגנה לישראל
+
+image: arabic gravestones/Beit Jann/16646 - מוחמד מחמוד קזמאל.jpg
+groundtruth: firstName: מוחמד | lastName: מחמוד קזמאל | fatherName: מחמוד | motherName: נג׳יב | age: 18 | birthDay: 1 | birthMonth: 1 | birthYear: 1938 | deathDay: 27 | deathMonth: 7 | deathYear: 1956 | deathCircumstances: נפל בעת מילוי תפקידו | paintingOrSculptures: פסל צבא ההגנה לישראל
+
+image: arabic gravestones/Horfeish/16648 - חוסאם  מרעי.jpg
+groundtruth: firstName: חוסאם  | lastName: מרעי  | fatherName: ג׳מילה  | motherName: סלמאן  | age: 22 | birthDay: 2 | birthMonth: 2 | birthYear: 1979 | deathDay: 12 | deathMonth: 9 | deathYear: 2001 | locationBirth: חורפיש  | deathCircumstances: נפל בעת מילוי תפקידו | paintingOrSculptures: פסל צבא ההגנה לישראל
+
+image: arabic gravestones/Horfeish/16649 - שריף  חיראלדין.jpg
+groundtruth: firstName: שריף  | lastName: חיראלדין  | fatherName: ווהיב  | motherName: עטר  | age: 27 | birthDay: 22 | birthMonth: 7 | birthYear: 1974 | deathDay: 21 | deathMonth: 8 | deathYear: 2001 | locationBirth: חורפיש  | deathCircumstances: נפל בעת שירותו | paintingOrSculptures: פסל צבא ההגנה לישראל
+
+image: arabic gravestones/Horfeish/16652 - סאמר  עאמר.jpg
+groundtruth: firstName: סאמר  | lastName: עאמר  | fatherName: מחמד | motherName: סאלחה  | age: 19 | birthDay: 10 | birthMonth: 2 | birthYear: 1981 | deathDay: 23 | deathMonth: 11 | deathYear: 2000 | locationBirth: חורפיש | deathCircumstances: נפל בפעילות מבצעית במעבר הארז  | paintingOrSculptures: פסל צבא ההגנה לישראל
+
+image: arabic gravestones/Horfeish/16654 - עלי  פארס.jpg
+groundtruth: firstName: עלי  | lastName: פארס  | fatherName: כמאל | motherName: מחסנה  | age: 35 | birthDay: 29 | birthMonth: 9 | birthYear: 1982 | deathDay: 26 | deathMonth: 7 | deathYear: 2017 | locationBirth: חורפיש | deathCircumstances: נפל בעת מילוי תפקידו
+
+image: arabic gravestones/Horfeish/16661 - ואפי  פארס.jpg
+groundtruth: firstName: ואפי  | lastName: פארס | fatherName: נאיף | motherName: תמימה | age: 19 | birthDay: 4 | birthMonth: 10 | birthYear: 1987 | deathDay: 29 | deathMonth: 5 | deathYear: 2006 | locationBirth: חורפיש | deathCircumstances: נפל בעת שירותו | paintingOrSculptures: פסל צבא ההגנה לישראל
+
+image: arabic gravestones/Horfeish/16662 - פאיז יוסף חיחי.jpg
+groundtruth: firstName: פאיז | lastName: יוסף חיחי  | fatherName: יוסף  | motherName: הניה  | age: 26 | birthDay: 28 | birthMonth: 9 | birthYear: 1976 | deathDay: 27 | deathMonth: 6 | deathYear: 2002 | locationBirth: חורפיש | deathCircumstances: נפל בעת מילוי תפקידו
+
+image: arabic gravestones/Horfeish/16664 - מבדא  גדבאן.jpg
+groundtruth: firstName: מבדא  | lastName: גדבאן  | fatherName: עאדל  | motherName: נעאמה  | age: 35 | birthDay: 27 | birthMonth: 11 | birthYear: 1967 | deathDay: 6 | deathMonth: 10 | deathYear: 2002 | locationBirth: חורפיש | deathCircumstances: נפל בעת מילוי תפקידו
+
+image: arabic gravestones/Horfeish/16666 - מחמוד חיראלדין.jpg
+groundtruth: firstName: מחמוד | lastName: חיראלדין | fatherName: אחמד  | motherName: נזירה  | age: 41 | birthDay: 28 | birthMonth: 12 | birthYear: 1977 | deathDay: 11 | deathMonth: 11 | deathYear: 2018 | locationBirth: חורפיש | deathCircumstances: נפל בקרב | paintingOrSculptures: פסל צבא ההגנה לישראל
+
+image: arabic gravestones/Horfeish/16668 - סעיד  שרף.jpg
+groundtruth: firstName: סעיד  | lastName: שרף  | fatherName: חסן  | motherName: זהר  | age: 33 | birthDay: 5 | birthMonth: 2 | birthYear: 1949 | deathDay: 11 | deathMonth: 11 | deathYear: 1982 | locationBirth: חורפיש | deathCircumstances: נפל  בעת מילוי תפקידו במבצע שלום הגליל | paintingOrSculptures: פסל צבא ההגנה לישראל
+
+image: arabic gravestones/Horfeish/16669 - מרזוק  סאבק.jpg
+groundtruth: firstName: מרזוק  | lastName: סאבק  | fatherName: מחמוד  | motherName: זליחה  | age: 44 | birthDay: 1 | birthMonth: 1 | birthYear: 1939 | deathDay: 11 | deathMonth: 11 | deathYear: 1982 | locationBirth: חורפיש | deathCircumstances: נפל בעת מילוי תפקידו במבצע שלום הגליל
+
+image: arabic gravestones/Horfeish/16670 - נהאד  סבאק.jpg
+groundtruth: firstName: נהאד  | lastName: סבאק  | fatherName: סלימאן | motherName: פרחה  | age: 19 | birthDay: 20 | birthMonth: 4 | birthYear: 1956 | deathDay: 4 | deathMonth: 8 | deathYear: 1975 | locationBirth: חורפיש | deathCircumstances: נפל בקרב | paintingOrSculptures: פסל צבא ההגנה לישראל
+
+image: arabic gravestones/Horfeish/16671 - עבד אלחאלק  חטיב.jpg
+groundtruth: firstName: עבד אלחאלק  | lastName: חטיב  | fatherName: קאסם  | motherName: תמימה  | age: 23 | birthDay: 12 | birthMonth: 6 | birthYear: 1953 | deathDay: 25 | deathMonth: 7 | deathYear: 1976 | locationBirth: חורפיש | deathCircumstances: נפל בעת מילוי תפקידו
+
+image: arabic gravestones/Horfeish/16672 - מוחלס  סלאמה.jpg
+groundtruth: firstName: מוחלס  | lastName: סלאמה  | fatherName: שפיק  | motherName: חפידה  | age: 29 | birthDay: 16 | birthMonth: 4 | birthYear: 1957 | deathDay: 2 | deathMonth: 6 | deathYear: 1986 | locationBirth: חורפיש | deathCircumstances: נפל בעת מילוי תפקידו 
+
+image: arabic gravestones/Horfeish/16673 - חאלד  שנאן.jpg
+groundtruth: firstName: חאלד  | lastName: שנאן  | fatherName: סעיד  | motherName: זין  | age: 19 | birthDay: 24 | birthMonth: 6 | birthYear: 1966 | deathDay: 7 | deathMonth: 7 | deathYear: 1985 | locationBirth: חורפיש | deathCircumstances: נפל בעת שירותו | paintingOrSculptures: פסל צבא ההגנה לישראל
+
+image: arabic gravestones/Horfeish/16674 - כרים  עאמר.jpg
+groundtruth: firstName: כרים  | lastName: עאמר  | fatherName: עלי  | motherName: פהדה | age: 23 | birthDay: 25 | birthMonth: 6 | birthYear: 1959 | deathDay: 19 | deathMonth: 11 | deathYear: 1982 | locationBirth: חורפיש | deathCircumstances: נפל בקרב בלבנון במבצע שלום הגליל | paintingOrSculptures: פסל צבא ההגנה לישראל
+
+image: arabic gravestones/Horfeish/16675 - פאיז  חסן חיחי.jpg
+groundtruth: firstName: פאיז  | lastName: חסן חיחי  | fatherName: פאטמה | motherName: חסן  | age: 19 | birthDay: 2 | birthMonth: 11 | birthYear: 1956 | deathDay: 17 | deathMonth: 2 | deathYear: 1975 | locationBirth: חורפיש | deathCircumstances: נפל בעת מילוי תפקידו | paintingOrSculptures: פסל צבא ההגנה לישראל
+
+image: arabic gravestones/Horfeish/16676 - סלמאן  פארס.jpg
+groundtruth: firstName: סלמאן  | lastName: פארס | fatherName: סלים  | motherName: דלה  | age: 25 | birthDay: 1 | birthMonth: 1 | birthYear: 1957 | deathDay: 11 | deathMonth: 11 | deathYear: 1982 | locationBirth: חורפיש  | deathCircumstances: נפל בעת מילוי תפקידו במבצע שלום הגליל
+
+image: arabic gravestones/Shfaram/16687.jpeg
+groundtruth: epitaph: بسم الله الرحمن الرحيم يا أيتها النفس المطمئنة ارجعي إلى ربك راضية مرضية فادخلي في عبادي وادخلي جنتي
+
+image: arabic gravestones/Shfaram/16917 - נעמה אבו גלאל.jpeg
+groundtruth: firstName: נעמה | lastName: אבו גלאל | fatherName: אבראהים | age: 57 | birthDay: 10 | birthMonth: 6 | birthYear: 1956 | deathDay: 12 | deathMonth: 11 | deathYear: 2013
+
+image: arabic gravestones/Shfaram/16926 - אמין ואקד.jpeg
+groundtruth: firstName: אמין | lastName: ואקד | age: 10 | birthDay: 12 | birthMonth: 8 | birthYear: 2011 | deathDay: 16 | deathMonth: 4 | deathYear: 2021
+
+image: arabic gravestones/Shfaram/16928 - מיסר חליל.jpeg
+groundtruth: firstName: מיסר | lastName: חליל | fatherName: דאהוד | age: 56 | birthDay: 5 | birthMonth: 11 | birthYear: 1943 | deathDay: 2 | deathMonth: 7 | deathYear: 1999
+
+image: arabic gravestones/Shfaram/16933 - מוסטפא  חליל.jpeg
+groundtruth: firstName: מוסטפא  | lastName: חליל | fatherName: מחמד | age: 76 | birthDay: 18 | birthMonth: 5 | birthYear: 1935 | deathDay: 24 | deathMonth: 10 | deathYear: 2011
+
+image: arabic gravestones/Shfaram/16934 - חסין אבו דלאל.jpeg
+groundtruth: firstName: חסין | lastName: אבו דלאל | fatherName: אחמד | age: 86 | birthDay: 30 | birthMonth: 12 | birthYear: 1933 | deathDay: 4 | deathMonth: 8 | deathYear: 2019
+
+image: arabic gravestones/Shfaram/16935 - אחמד אלוני.jpeg
+groundtruth: firstName: אחמד | lastName: אלוני | fatherName: מחמוד | age: 50 | birthYear: 1929 | deathYear: 1981
+
+image: arabic gravestones/Shfaram/16936 - עבלה דלאל.jpeg
+groundtruth: firstName: עבלה | lastName: דלאל | fatherName: עבאס | age: 65 | birthDay: 14 | birthMonth: 4 | birthYear: 1948 | deathDay: 7 | deathMonth: 3 | deathYear: 2013
+
+image: arabic gravestones/Shfaram/16937 - אחמד אבו עטיה.jpeg
+groundtruth: firstName: אחמד | lastName: אבו עטיה | fatherName: דרויש | age: 76 | birthYear: 1949 | deathDay: 30 | deathMonth: 12 | deathYear: 2018 | nickname: אבו מדין
+
+image: arabic gravestones/Shfaram/16938 - דרגאם אבו אלעגור.jpeg
+groundtruth: firstName: דרגאם | lastName: אבו אלעגור | fatherName: חליל | age: 51
+
+image: arabic gravestones/Shfaram/16939 - היגר אלסגיר.jpeg
+groundtruth: firstName: היגר | lastName: אלסגיר | fatherName: אבראהים
+
+image: arabic gravestones/Shfaram/16940 - עפאף עקול.jpeg
+groundtruth: firstName: עפאף | lastName: עקול | fatherName: עבד אלגאבר | age: 84 | birthYear: 1937 | deathDay: 15 | deathMonth: 9 | deathYear: 2021
+
+image: arabic gravestones/Shfaram/16940_2 - עפאף עקול.jpeg
+groundtruth: firstName: עפאף | lastName: עקול | fatherName: עבד אלגאבר | age: 84 | birthYear: 1937 | deathDay: 15 | deathMonth: 9 | deathYear: 2021
+
+image: arabic gravestones/Shfaram/16941 - עלאא אלדין.jpeg
+groundtruth: firstName: עלאא אלדין | fatherName: גמאל
+
+image: arabic gravestones/Shfaram/16942 - עלי קדרי.jpeg
+groundtruth: firstName: עלי | lastName: קדרי | fatherName: מחמד | age: 77 | birthDay: 1 | birthMonth: 1 | birthYear: 1943 | deathDay: 28 | deathMonth: 11 | deathYear: 2020 | nickname: אבו חסין
+
+image: arabic gravestones/Shfaram Muslim/16688 - נאיפה אבו אלפול.jpeg
+groundtruth: firstName: נאיפה | lastName: אבו אלפול | location: 1 | fatherName: מחמד | age: 65 | birthYear: 1941 | deathDay: 2 | deathMonth: 3 | deathYear: 2006 | nickname: الحجه | locationBirth: שפרעם
+
+image: arabic gravestones/Shfaram Muslim/16689 - עלי קאדרי.jpeg
+groundtruth: firstName: עלי | lastName: קאדרי | fatherName: מחמד | age: 77 | birthDay: 1 | birthMonth: 1 | birthYear: 1943 | deathDay: 28 | deathMonth: 11 | deathYear: 2020 | nickname: אבו חסין
+
+image: arabic gravestones/Shfaram Muslim/16691 - עבד אלרחמן אלשאער.jpeg
+groundtruth: firstName: עבד אלרחמן | lastName: אלשאער | fatherName: סאלח | birthDay: 16 | birthMonth: 6 | birthYear: 1996 | deathDay: 16 | deathMonth: 6 | deathYear: 1996
+
+image: arabic gravestones/Shfaram Muslim/16692 - אמנה אלוני.jpeg
+groundtruth: firstName: אמנה | lastName: אלוני | fatherName: אחמד | age: 74 | birthYear: 1924 | deathDay: 27 | deathMonth: 8 | deathYear: 1998 | epitaph: צמחים
+
+image: arabic gravestones/Shfaram Muslim/16694 - חאלד זיוד.jpeg
+groundtruth: firstName: חאלד | lastName: זיוד | fatherName: דיב | age: 52 | birthDay: 1 | birthMonth: 7 | birthYear: 1958 | deathDay: 17 | deathMonth: 2 | deathYear: 2010
+
+image: arabic gravestones/Shfaram Muslim/16698 - אין אין.jpeg
+groundtruth: firstName: אין | lastName: אין | location: שפרעם
+
+image: arabic gravestones/Shfaram Muslim/16699 - לוטפיה עבדאללה.jpeg
+groundtruth: firstName: לוטפיה | lastName: עבדאללה | location: שפרעם | birthYear: 1932 | nickname: קודרה קורטאן
+
+image: arabic gravestones/Shfaram Muslim/16701 - רוחיה קאדרי.jpeg
+groundtruth: firstName: רוחיה | lastName: קאדרי | location: שפרעם | birthYear: 1941 | nickname: אם גמאל
+
+image: arabic gravestones/Shfaram Muslim/16702 - מחמד פרוחי.jpeg
+groundtruth: firstName: מחמד | lastName: פרוחי | location: שפרעם | fatherName: דוד
+
+image: arabic gravestones/Shfaram Muslim/16704 - חסין אלשאער.jpeg
+groundtruth: firstName: חסין | lastName: אלשאער | location: שפרעם | fatherName: מחמד | age: 52 | birthYear: 1934 | deathDay: 10 | deathMonth: 8 | deathYear: 1985
+
+image: arabic gravestones/Shfaram Muslim/16705 - חסן אלשאער.jpeg
+groundtruth: firstName: חסן | lastName: אלשאער | location: שפרעם | fatherName: מחמד | age: 69 | birthDay: 3 | birthMonth: 10 | birthYear: 2000
+
+image: arabic gravestones/Kfar Manda/16861 - נגלאא אבו שקרא.jpg
+groundtruth: firstName: נגלאא | lastName: אבו שקרא | location: 2 | fatherName: מחמוד | age: 51 | birthYear: 1970 | deathDay: 4 | deathMonth: 6 | deathYear: 2021
+
+image: arabic gravestones/Kfar Manda/16862 - זכיה עבדאלחלים.jpg
+groundtruth: firstName: זכיה | lastName: עבדאלחלים | location: 2 | fatherName: סעוד | age: 76 | birthYear: 1945 | deathDay: 18 | deathMonth: 1 | deathYear: 2021 | locationBirth: ישראל
+
+image: arabic gravestones/Kfar Manda/16864 - נגלאא חוש.jpg
+groundtruth: firstName: נגלאא | lastName: חוש | fatherName: مصطفى | age: 81 | birthYear: 1938 | deathDay: 28 | deathMonth: 9 | deathYear: 2019
+
+image: arabic gravestones/Kfar Manda/16865 - רסמיה קדח.jpg
+groundtruth: firstName: רסמיה | lastName: קדח | location: 2 | fatherName: חסין | birthDay: 25 | birthMonth: 4 | birthYear: 1938 | deathDay: 13 | deathMonth: 4 | deathYear: 2021
+
+image: arabic gravestones/Kfar Manda/16866 - קאסם חלף.jpg
+groundtruth: firstName: קאסם | lastName: חלף | fatherName: חסין | age: 78 | birthYear: 1943 | deathDay: 24 | deathMonth: 2 | deathYear: 2021
+
+image: arabic gravestones/Kfar Manda/16866_2 - קאסם חלף.jpg
+groundtruth: firstName: קאסם | lastName: חלף | fatherName: חסין | age: 78 | birthYear: 1943 | deathDay: 24 | deathMonth: 2 | deathYear: 2021
+
+image: arabic gravestones/Kfar Manda/16869 - גאזי עודה.jpg
+groundtruth: firstName: גאזי | lastName: עודה | location: 3
+
+image: arabic gravestones/Kfar Manda/16870 - חאלד עודה.jpg
+groundtruth: firstName: חאלד | lastName: עודה | fatherName: גאזי | motherName: חנאן | age: 20 | birthDay: 20 | birthMonth: 11 | birthYear: 1999 | deathDay: 20 | deathMonth: 12 | deathYear: 2019 | locationBirth: ישראל | deathCircumstances: מחלה | placeOfDeath: בבית
+
+image: arabic gravestones/Kfar Manda/16872 - פאטמה חלף.jpg
+groundtruth: firstName: פאטמה | lastName: חלף | fatherName: חסן | age: 71 | birthDay: 30 | birthMonth: 5 | birthYear: 1950 | deathDay: 14 | deathMonth: 6 | deathYear: 2021 | locationBirth: ישראל
+
+image: arabic gravestones/Kfar Manda/16873 - פאטמה חוש.jpg
+groundtruth: firstName: פאטמה | lastName: חוש | fatherName: חסן | age: 37 | birthDay: 3 | birthMonth: 2 | birthYear: 1982 | deathDay: 14 | deathMonth: 9 | deathYear: 2019 | locationBirth: ישראל
+
+image: arabic gravestones/Kfar Manda/16879 - עבאס בושנאק.jpg
+groundtruth: firstName: עבאס | lastName: בושנאק | fatherName: מוסטפא | birthDay: 25 | birthMonth: 2 | birthYear: 1968 | deathDay: 7 | deathMonth: 3 | deathYear: 2016
+
+image: arabic gravestones/Kfar Manda/16880 - עלי מוסא.jpg
+groundtruth: firstName: עלי | lastName: מוסא | fatherName: מוסטפא | birthDay: 30 | birthMonth: 12 | birthYear: 1959 | deathDay: 19 | deathMonth: 4 | deathYear: 2017
+
+image: arabic gravestones/Kfar Manda/16881 - מסעדה זידאן.jpg
+groundtruth: firstName: מסעדה | lastName: זידאן | location: 4 | fatherName: מוחמד | age: 73 | birthYear: 1944 | deathDay: 22 | deathMonth: 2 | deathYear: 2017 | locationBirth: ישראל
+
+image: arabic gravestones/Kfar Manda/16882 - סלאח עזאם.jpg
+groundtruth: firstName: סלאח | lastName: עזאם | fatherName: חסן | age: 70 | birthYear: 1948 | deathDay: 29 | deathMonth: 11 | deathYear: 2018
+
+image: arabic gravestones/Kfar Manda/16883 - חסן זידאן.jpg
+groundtruth: firstName: חסן | lastName: זידאן | fatherName: עבאס | age: 74 | birthYear: 1942 | deathDay: 26 | deathMonth: 2 | deathYear: 2016
+
+image: arabic gravestones/Kfar Manda/16884 - ראאד חוש.jpg
+groundtruth: firstName: ראאד | lastName: חוש | fatherName: אסעד | age: 32 | birthDay: 12 | birthMonth: 3 | birthYear: 1982 | deathDay: 15 | deathMonth: 10 | deathYear: 2014
+
+image: arabic gravestones/Kfar Manda/16885 - מוחמד זידאן.jpg
+groundtruth: firstName: מוחמד | lastName: זידאן | fatherName: דיאב | deathDay: 6 | deathMonth: 7 | deathYear: 2019 | locationBirth: ישראל | deathCircumstances: מחלת סרטן
+
+image: arabic gravestones/Kfar Manda/16886 - אחמד חוש.jpg
+groundtruth: firstName: אחמד | lastName: חוש | fatherName: מחמוד | age: 103 | birthYear: 1911 | deathDay: 5 | deathMonth: 4 | deathYear: 2014
+
+image: arabic gravestones/Kfar Manda/16887 - אבראהים סיף.jpg
+groundtruth: firstName: אבראהים | lastName: סיף | fatherName: מחמוד | age: 80 | birthDay: 31 | birthMonth: 5 | birthYear: 1938 | deathDay: 17 | deathMonth: 2 | deathYear: 2016
+
+image: arabic gravestones/Kfar Manda/16888 - פואד זידאן.jpg
+groundtruth: firstName: פואד | lastName: זידאן | location: 6 | fatherName: פדל | age: 70 | birthDay: 1 | birthMonth: 1 | birthYear: 1943 | deathDay: 21 | deathMonth: 11 | deathYear: 2013 | locationBirth: ישראל
+
+image: arabic gravestones/Kfar Manda/16889 - עאטף זידאן.jpg
+groundtruth: firstName: עאטף | lastName: זידאן | location: 6 | fatherName: עטיה | age: 57 | birthYear: 1956 | deathDay: 22 | deathMonth: 9 | deathYear: 2013 | locationBirth: ישראל
+
+image: arabic gravestones/Kfar Manda/16890 - מסעדה מוראד.jpg
+groundtruth: firstName: מסעדה | lastName: מוראד | fatherName: מוחמד | age: 72 | birthDay: 1 | birthMonth: 1 | birthYear: 1945 | deathDay: 17 | deathMonth: 12 | deathYear: 2017
+
+image: arabic gravestones/Kfar Manda/16891 - עבדאלסלאם עיסאוי.jpg
+groundtruth: firstName: עבדאלסלאם | lastName: עיסאוי | fatherName: חאלד | age: 34 | birthDay: 28 | birthMonth: 3 | birthYear: 1984 | deathDay: 24 | deathMonth: 4 | deathYear: 2018
+
+image: arabic gravestones/Kfar Manda/16892 - מנוא עיסאוי.jpg
+groundtruth: firstName: מנוא | lastName: עיסאוי | fatherName: סלימאן | birthDay: 4 | deathDay: 4 | deathMonth: 8 | deathYear: 2017
+
+image: arabic gravestones/Kfar Manda/16893 - דר מוחמד חוש.jpg
+groundtruth: firstName: ד"ר מוחמד | lastName: חוש | fatherName: מחמוד | age: 52 | birthDay: 3 | birthMonth: 4 | birthYear: 1966 | deathDay: 29 | deathMonth: 4 | deathYear: 2018
+
+image: arabic gravestones/Kfar Manda/16894 - יוסף עיסאוי.jpg
+groundtruth: firstName: יוסף | lastName: עיסאוי | fatherName: מוסא | age: 78 | birthDay: 1 | birthMonth: 4 | birthYear: 1941 | deathDay: 1 | deathMonth: 3 | deathYear: 2019
+
+image: arabic gravestones/Kfar Manda/16896 - חדרה טאהא.jpg
+groundtruth: firstName: חדרה | lastName: טאהא | fatherName: עבד אללה | age: 92 | birthDay: 1 | birthMonth: 1 | birthYear: 1926 | deathDay: 1 | deathMonth: 5 | deathYear: 2018
+
+image: arabic gravestones/Kfar Manda/16916 - מוחמד עבד אלחלים.jpg
+groundtruth: firstName: מוחמד | lastName: עבד אלחלים | fatherName: אחמד | age: 22 | birthDay: 12 | birthMonth: 11 | birthYear: 1994 | deathDay: 23 | deathMonth: 12 | deathYear: 2016
+
+image: arabic gravestones/Kfar Manda/16919 - נאיף זיאדנה.jpg
+groundtruth: firstName: נאיף | lastName: זיאדנה | location: 6 | fatherName: מוסטפא | age: 62 | birthDay: 2 | birthMonth: 9 | birthYear: 1954 | deathDay: 24 | deathMonth: 4 | deathYear: 2016
+
+image: arabic gravestones/Kfar Manda/16920 - סבחה זערורה.jpg
+groundtruth: firstName: סבחה | lastName: זערורה | fatherName: מוסטפא | age: 74 | birthYear: 1946 | deathDay: 4 | deathMonth: 8 | deathYear: 2020
+
+image: arabic gravestones/Kfar Manda/16922 - נגאח זידאן.jpg
+groundtruth: firstName: נגאח | lastName: זידאן | location: 6 | fatherName: סאלח | age: 52 | birthDay: 25 | birthMonth: 4 | birthYear: 1968 | deathDay: 11 | deathMonth: 4 | deathYear: 2020 | locationBirth: ישראל
+
+image: arabic gravestones/Kfar Manda/16923 - רחאב שנאוי.jpg
+groundtruth: firstName: רחאב | lastName: שנאוי | fatherName: סולימאן | age: 48 | birthYear: 1961 | deathDay: 10 | deathMonth: 8 | deathYear: 2009
+
+image: arabic gravestones/Kfar Manda/16924 - ריאד שנאוי.jpg
+groundtruth: firstName: ריאד | lastName: שנאוי | fatherName: יאסין | age: 67 | birthYear: 1947 | deathDay: 16 | deathMonth: 8 | deathYear: 2014
+
+image: arabic gravestones/Kfar Manda/16925 - אם נאגי קדח.jpg
+groundtruth: firstName: אם נאגי | lastName: קדח | location: 5 | deathYear: 1992
+
+image: arabic gravestones/Kfar Manda/16927 - זכי קדח.jpg
+groundtruth: firstName: זכי | lastName: קדח | location: 5 | fatherName: אחמד | age: 57 | birthYear: 1937 | deathDay: 23 | deathMonth: 12 | deathYear: 1994
+
+image: arabic gravestones/Kfar Manda/16929 - יאסין קדח.jpg
+groundtruth: firstName: יאסין | lastName: קדח | fatherName: זין | deathDay: 17 | deathMonth: 2 | deathYear: 1985 | locationBirth: ישראל
+
+image: arabic gravestones/Kfar Manda/16931 - חסן זידאן.jpg
+groundtruth: firstName: חסן | lastName: זידאן | location: 7 | fatherName: חליל | age: 81 | birthYear: 1940 | deathDay: 13 | deathMonth: 2 | deathYear: 2021
+
+image: arabic gravestones/Kfar Manda/16932 - דיאא קדח.jpg
+groundtruth: firstName: דיאא | lastName: קדח | fatherName: אחמד | deathDay: 23 | deathMonth: 9 | deathYear: 2020
+
+image: arabic gravestones/Yarka/16943 - לסאם זגיר.jpeg
+groundtruth: firstName: לסאם | lastName: זגיר | fatherName: פיסל | motherName: מואהב | age: 32 | birthDay: 28 | birthMonth: 12 | birthYear: 1988 | deathDay: 21 | deathMonth: 9 | deathYear: 2021 | deathCircumstances: נפל בפעילת מבצעית | profession: חייל/לוחם
+
+image: arabic gravestones/Majdal Shams/16946 - סלמאן אבו סאלח.jpeg
+groundtruth: firstName: סלמאן | lastName: אבו סאלח | fatherName: טאהר | maidenName: אבו סאלח | age: 94 | birthYear: 1914 | deathDay: 2 | deathMonth: 2 | deathYear: 2008 | immigrationYear: 1967 | locationBirth: סוריה | deathCircumstances: בריאותו מתדרדרת | profession: ראש הגוף הדתי הרוחני של הכת | placeOfDeath: מגדל שמס | epitaph: הוא נחשב לאחת הדמויות הדתיות והפוליטיות הבולטות בגולן | symbols: קבר מפואר  | personalMemories: כבודו השייח' ז"ל הוא אחד הדמויות הדתיות, החברתיות והפוליטיות הבולטות בגולן. היה לו היסטוריה ארוכה במאבק הלאומי של תושבי הגולן, והוא היה תומך וסנגור של התנועה הלאומית הסורית במדינה. הגולן מאז השקתו ב-1967. הוא נודע בתפקידו המרכזי בעימותים שהיו עדים לכפרים עם רשויות הכיבוש הישראליות ב-1982, כאשר ישראל ניסתה להטיל אזרחות ישראלית על תושבי הגולן בכוח הנשק, אך נוכחותם של שייח' אבו סאלח ומספר אזרחים. מנהיגים בולטים ודחייה של אנשי הגולן מנעו זאת. ראוי לציין ששיח' אבו סאלח זכה לאמון רב בגולן הסורי הכבוש, וקבוצה גדולה של פטריוטים, פוליטיקאים והרשות הדתית בכל הכפרים עזרו לו להתעמת עם התוכניות הישראליות. 
+
+image: arabic gravestones/Majdal Shams/16948 - קמאל  אבו סאלח.jpeg
+groundtruth: firstName: קמאל  | lastName: אבו סאלח  | fatherName: אסעד  | maidenName: אבו סאלח | age: 72 | birthYear: 1911 | deathDay: 15 | deathMonth: 9 | deathYear: 1983 | nickname: אבו מגד  | immigrationYear: 1967 | locationBirth: סוריה 
+
+image: arabic gravestones/Majdal Shams/16949 - קאסם אלסבאג.jpeg
+groundtruth: firstName: קאסם | lastName: אלסבאג  | age: 106 | birthYear: 1898 | deathDay: 3 | deathMonth: 1 | deathYear: 2004
+
+image: arabic gravestones/Halot Majdal Shams/16947 - סעיד אלספדי.jpeg
+groundtruth: firstName: סעיד | lastName: אלספדי | fatherName: חמד | maidenName: ספדי  | age: 94 | birthYear: 1918 | deathDay: 31 | deathMonth: 10 | deathYear: 2012 | nickname: אבו אחמד  | immigrationYear: 1967 | locationBirth: סוריה  | deathCircumstances: מזדקן | profession: שיח  | placeOfDeath: מגדל שמס | paintingOrSculptures: מקדש | epitaph: הגופה נטמנה במקום בו מתפללים ובמה שנקרא בשפה הערבית "خلوة/חלוה" | symbols: מקדש | personalMemories: השיח' הנכבד אבו אחמד ז"ל, ירחם עליו ה', היה ידוע לכל מימי חייו שהוא אחד מטובי החסידים של התקופה הזו, שכן התבלט בסוד השופע שלו, בנפשו הטהורה ובנפשו. כנות נדירה. כבודו השייח' אבו אחמד סעיד אל-ספדי נחשב לאחד מאנשי הדת האדוקים ומעריכים ברמת העדה הדרוזית בכלל, שכן הוא בילה את חייו במסירות ובסגפנות. המנוח היה דוגמה לכהונה מחויב וסגפן, שכן הוא אכל רק ממה שהרוויחו ידיו, ורק מעייפותו ומזיעת אפו.
+
+image: arabic gravestones/Julis/16950 - אמין  טריף.jpg
+groundtruth: firstName: אמין  | lastName: טריף  | fatherName: מחמד  | maidenName: טריף  | age: 95 | birthYear: 1898 | deathDay: 2 | deathMonth: 10 | deathYear: 1993 | locationBirth: גוליס | placeOfDeath: גוליס  | paintingOrSculptures: מקדש  | personalMemories: כיוון שהוד מעלתו קיבל על עצמו את ההנהגה הרוחנית של הכת ב-21/3/1928, הוא הציב לעצמו תכנית מנחה ותנועת מודעות לבני הכת בארץ. הוא סיכם עם מספר אנשי דת אז בארץ לערוך סיורים שכללו את כל הכפרים הדרוזים שמטרתם להטיף, להדריך ולהפעיל את התנועה הדתית בקרב בני העדה הדרוזית. סיורים אלו חזרו על עצמם מדי שנה, וחברי הכת המתינו לבואו של הוד וראו בכך חגם. המשלחת הייתה אחראית לפתרון כל הבעיות שהתרחשו בכפרים הדרוזים. האתגר הראשון שעמד בפני הוד מעלתו היה בשנת 1936, אז התקוממו הארגונים הפוליטיים בארצות אלו זה בזה, ולא היה ביטחון והרס בארץ זו, ואף אחד מהכפרים הדרוזיים בישראל לא יכול היה לשאת באחריות בשל העוני ששרר במדינה. כבודו הצליח למנוע את מעורבותה של הכת בסכסוכים פוליטיים אלו ולשמור על כבודה וכבודה של הכת. בשנת 1940, עלה כבודו בתוקף נגד תביעת הקהילה האסלאמית לבעלות על מקדשו של נביא האל שועיב עליו השלום, בחטין. בשנת 1946 עמד בראשו את המשלחת הדרוזית הכללית, שכללה אישים מסוריה, לבנון ופלסטין, אשר ביקשו פיוס בין העם לחרשים בהר הדרוזי. 
+
+image: arabic gravestones/Silwan Martyrs/17003 - מחמד אלעבאסי.jpg
+groundtruth: firstName: מחמד | lastName: אלעבאסי | location: סילוואן | fatherName: דווד | age: 58 | birthYear: 1914 | deathDay: 19 | deathMonth: 1 | deathYear: 1972 | nickname: אלעמיד\ אלזעים | locationBirth: סילוואן | deathCircumstances: מחלה | profession: דיקן | placeOfDeath: עמאן, ירדן
+
+image: arabic gravestones/Nazareth Old Muslim/17008 - תופיק זיאד.jpeg
+groundtruth: firstName: תופיק | lastName: זיאד | location: נצרת | fatherName: אמין | age: 65 | birthDay: 7 | birthMonth: 5 | birthYear: 1929 | deathDay: 5 | deathMonth: 7 | deathYear: 1994 | locationBirth: נצרת | deathCircumstances: תאונת דרכם | profession: משורר | placeOfDeath: עמק הירדן | paintingOrSculptures: אין | epitaph: קבר מפואר
+
+image: arabic gravestones/Uzair Rumana Rumat A-Heib/16988 - פריגי עזירי.jpg
+groundtruth: firstName: פריגי | lastName: עזירי | fatherName: מוחמד | age: 76 | birthYear: 1933 | deathDay: 11 | deathMonth: 2 | deathYear: 2009 | immigrationDay: 16 | immigrationMonth: 1 | immigrationYear: 2022 | personalMemories: לקרוא סורת אל- פאתחה על נשמתה
+
+image: arabic gravestones/Uzair Rumana Rumat A-Heib/16989 - עזאם פלאח.jpg
+groundtruth: firstName: עזאם | lastName: פלאח | fatherName: אחמד | age: 24 | birthDay: 6 | birthMonth: 6 | birthYear: 1985 | deathDay: 8 | deathMonth: 7 | deathYear: 2009 | locationBirth: רמת אל-הייב | deathCircumstances: גופתו של הצעיר נמצאה במסילת המים בשדת אל-בטוף.  | placeOfDeath: שדת אל-בטוף | personalMemories: לקרוא את סורת אל-פאתחה על נשמתו
+
+image: arabic gravestones/Uzair Rumana Rumat A-Heib/16990 - עבד  אסעיד.jpg
+groundtruth: firstName: עבד  | lastName: אסעיד | fatherName: עבד אללה | age: 80 | birthYear: 1924 | deathDay: 25 | deathMonth: 8 | deathYear: 2004 | locationBirth: רומאנה
+
+image: arabic gravestones/Uzair Rumana Rumat A-Heib/16992 - אחמד רמאינה.jpg
+groundtruth: firstName: אחמד | lastName: רמאינה | fatherName: ח'ליל | age: 62 | birthYear: 1933 | deathYear: 1995 | locationBirth: רומאנה
+
+image: arabic gravestones/Uzair Rumana Rumat A-Heib/16994 - מחמוד סאלח.jpg
+groundtruth: firstName: מחמוד | lastName: סאלח  | fatherName: ח'ליל | age: 58 | birthDay: 15 | birthMonth: 3 | birthYear: 1957 | deathDay: 31 | deathMonth: 10 | deathYear: 2015
+
+image: arabic gravestones/Uzair Rumana Rumat A-Heib/16995 - מחמוד ח'ליל.jpg
+groundtruth: firstName: מחמוד | lastName: ח'ליל | motherName: סאלח | age: 23 | birthYear: 1934 | deathYear: 1957
+
+image: arabic gravestones/Uzair Rumana Rumat A-Heib/16996 - מוסא רשיד.jpg
+groundtruth: firstName: מוסא | lastName: רשיד | age: 81 | birthYear: 1890 | deathYear: 1971
+
+image: arabic gravestones/Uzair Rumana Rumat A-Heib/16997 - חוסין פלאח.jpg
+groundtruth: firstName: חוסין | lastName: פלאח | fatherName: מוסא | age: 75 | birthYear: 1928 | deathDay: 26 | deathMonth: 4 | deathYear: 2003 | nickname: הוא היה מו'תור ועגיד ב רמת אל-הייב | locationBirth: רמת אל-הייב
+
+image: arabic gravestones/Uzair Rumana Rumat A-Heib/17001 - ודחה פלאח.jpg
+groundtruth: firstName: ודחה | lastName: פלאח | fatherName: עבד אללה | age: 79 | birthYear: 1928 | deathDay: 27 | deathMonth: 3 | deathYear: 2007
+
+image: arabic gravestones/Uzair Rumana Rumat A-Heib/17009.jpg
+groundtruth: firstName: عزام | lastName: فلاح | fatherName: احمد | birthDay: 6 | birthMonth: 6 | birthYear: 1985 | deathDay: 8 | deathMonth: 7 | deathYear: 2009 | epitaph: الفاتحة المرحوم عزام احمد حسن فلاح ولد سنة: ١٩٨٥/٦/٦ توفي سنة: ٢٠٠٩/٧/٨
+
+image: arabic gravestones/Uzair Rumana Rumat A-Heib/17010 - מחמד רחאל.jpg
+groundtruth: firstName: מחמד | lastName: רחאל | fatherName: פארס | age: 17 | birthDay: 1 | birthMonth: 2 | birthYear: 1977 | deathYear: 1994
+
+image: arabic gravestones/Uzair Rumana Rumat A-Heib/17012 - יוסף פלאח.jpg
+groundtruth: firstName: יוסף | lastName: פלאח | age: 67 | birthDay: 1 | birthMonth: 1 | birthYear: 1939 | deathDay: 16 | deathMonth: 9 | deathYear: 2006
+
+image: arabic gravestones/Uzair Rumana Rumat A-Heib/17013 - מוסא פלאח.jpg
+groundtruth: firstName: מוסא | lastName: פלאח | birthYear: 1888 | deathDay: 4 | deathMonth: 3 | deathYear: 1976
+
+image: arabic gravestones/Uzair Rumana Rumat A-Heib/17014 - פאטמה גואמיס.jpg
+groundtruth: firstName: פאטמה | lastName: גואמיס | deathDay: 24 | deathMonth: 1 | deathYear: 2011
+
+image: arabic gravestones/Uzair Rumana Rumat A-Heib/17015 - סארה אבו.jpg
+groundtruth: firstName: סארה | lastName: אבו | deathDay: 23 | deathMonth: 12 | deathYear: 2008
+
+image: arabic gravestones/Uzair Rumana Rumat A-Heib/17016 - עאאשה אבו חוסין.jpg
+groundtruth: firstName: עאאשה | lastName: אבו חוסין | birthYear: 1935 | deathDay: 21 | deathMonth: 12 | deathYear: 2018
+
+image: arabic gravestones/Uzair Rumana Rumat A-Heib/17024 - מרעי פלאח.jpg
+groundtruth: firstName: מרעי | lastName: פלאח | fatherName: עבד אללה | motherName: שתייה | age: 32 | birthDay: 1 | birthMonth: 1 | birthYear: 1936 | deathDay: 8 | deathMonth: 4 | deathYear: 1968 | locationBirth: רמת אל-הייב | deathCircumstances: נפל בפעילות פבצעית | profession: לא ידוע | epitaph: الله يرحمك.. לקרוא את סורת אל-פאתחה על נשמתו | symbols: סמל כוכבית בצד ימין למעלה | personalMemories: נפל במלחמת שנת 1967 בפעילות פבצעית
+
+image: arabic gravestones/Uzair Rumana Rumat A-Heib/17034 - עלאא נבאבתה.jpg
+groundtruth: firstName: עלאא | lastName: נבאבתה | fatherName: מחמד | deathDay: 10 | deathMonth: 10 | deathYear: 2017
+
+image: arabic gravestones/Uzair Rumana Rumat A-Heib/17035 - שאדי.jpg
+groundtruth: firstName: שאדי
+
+image: arabic gravestones/Eilabun/17027 - פאטמה דג'ש.jpg
+groundtruth: firstName: פאטמה | lastName: דג'ש  | age: 76 | birthYear: 1940 | deathDay: 11 | deathMonth: 6 | deathYear: 2016 | locationBirth: דיר חנא | deathCircumstances: המחלה שלה הייתה קשה והיא נפתרה ביום שהשתתפה בזיכרון של אל-נקבה  | paintingOrSculptures: תמונת המנוחה
+
+image: arabic gravestones extra/Menahamia/9554 - פלורה מאיר.jpg
+groundtruth: firstName: פלורה | lastName: מאיר | location: Row 2 | fatherName: דוד | motherName: עישה | jewishDeathDay: ד | jewishDeathMonth: שבט | jewishDeathYear: תשעד | paintingOrSculptures: בית נר מאחורי המצבה | epitaph: אמא זכרך לא ימוש מליבנו לעד אמנו אחותנו דודתנו וסבתנו היקרה והאהובה יא מאמא עלש משיתי אנתי עומרי וחיאתי דמוע עיני פיכ יא מאמא שחאל זריתי וחממתי פיא אנתי משיתי וחליתיני יא מאמא טול עומרי מננסכ יא ער'זאלי | symbols: מגן דוד
+
+image: arabic gravestones extra/Rosh Pinna/9709 - גרצונה מימון.jpg
+groundtruth: firstName: גרצונה | lastName: מימון | location: חלקה י"א | fatherName: יצחק | motherName: מירי | maidenName: לגזיאל (שם הנישואין של בעלה המנוח שמת בטריפולי) | age: 71 | deathDay: 18 | deathMonth: 2 | deathYear: 1960 | jewishDeathDay: כ' | jewishDeathMonth: בשבט | jewishDeathYear: תש"כ | immigrationYear: 1950 | locationBirth: טריפולי | deathCircumstances: צינון, שפעת.  | placeOfDeath: ראש פינה | paintingOrSculptures: עששית | epitaph: "אמנו היקרה" מצבה ממוסגרת דפוס | personalMemories: אני הנין שלה, אליאור דוד, הבן של הנכדה שלה דוריס דוד, הנכד של הבת שלה רינה קריאף, אמא שלי קיבלה את צבע העיניים שלה כחולות ירוקות בהירות בהירות, בעלת שורשים ממגורשי ספרד ואיטליה, אישה אלמנה שעלתה עם 2 בנותיה ואחיה כאשר כל שאר ילדיה היו נשואים ועלו לבד לארץ ישראל, סבתא שלי היתה גרה איתה בראש פינה עד יום מותה ולאחר מכן עברה קרוב לאחותה מירי לנתניה. 
+
+image: arabic gravestones extra/Rosh Pinna/9709_2 - גרצונה מימון.jpg
+groundtruth: firstName: גרצונה | lastName: מימון | location: חלקה י"א | fatherName: יצחק | motherName: מירי | maidenName: לגזיאל (שם הנישואין של בעלה המנוח שמת בטריפולי) | age: 71 | deathDay: 18 | deathMonth: 2 | deathYear: 1960 | jewishDeathDay: כ' | jewishDeathMonth: בשבט | jewishDeathYear: תש"כ | immigrationYear: 1950 | locationBirth: טריפולי | deathCircumstances: צינון, שפעת.  | placeOfDeath: ראש פינה | paintingOrSculptures: עששית | epitaph: "אמנו היקרה" מצבה ממוסגרת דפוס | personalMemories: אני הנין שלה, אליאור דוד, הבן של הנכדה שלה דוריס דוד, הנכד של הבת שלה רינה קריאף, אמא שלי קיבלה את צבע העיניים שלה כחולות ירוקות בהירות בהירות, בעלת שורשים ממגורשי ספרד ואיטליה, אישה אלמנה שעלתה עם 2 בנותיה ואחיה כאשר כל שאר ילדיה היו נשואים ועלו לבד לארץ ישראל, סבתא שלי היתה גרה איתה בראש פינה עד יום מותה ולאחר מכן עברה קרוב לאחותה מירי לנתניה. 
+
+image: arabic gravestones extra/Degania A/14939 - שרה הדר.jpg
+groundtruth: firstName: שרה | lastName: הדר | fatherName: יעקב עבאדי | motherName: ויקטוריה עבאדי | birthYear: 1939 | deathYear: 2019 | jewishDeathDay: ה | jewishDeathMonth: אייר | jewishDeathYear: תשעט | epitaph: דרכיה דרכי נעם וכל נתיבותיה שלום אמנו, סבתנו ואחותנו האהובה באצילות נפשך אהבתך ורוחב ליבך תהיי בליבנו לעד רוחי אנלנו
+
+image: arabic gravestones extra/Unknown cemetery/16851.png
+groundtruth: epitaph: بسم الله الرحمن الرحيم يا أيتها النفس المطمئنة ارجعي إلى ربك راضية مرضية فادخلي في عبادي وادخلي جنتي صدق الله العظيم
+
+image: arabic gravestones extra/Akko/17026 - ג'סאן קנפאני.jpg
+groundtruth: firstName: ג'סאן | lastName: קנפאני | fatherName: פאיז  | motherName: עעאאשה | age: 36 | birthDay: 9 | birthMonth: 4 | birthYear: 1936 | deathDay: 8 | deathMonth: 7 | deathYear: 1972 | locationBirth: עכו | deathCircumstances: נרצח על ידי המוסד הישראלי  | profession: משורר ועיתונאי | paintingOrSculptures: תמונה שלו | epitaph: לקרוא את סורת אל-פאתחה על נשמתו . الله يرحمك.. | symbols: התמונה שלו וכתוב את איית "אל קורסי" | personalMemories: אנדרטה לזכרו בבית עלמין עכו
+
+image: arabic gravestones extra/British Haifa (Jaffa Road) Cemetery/19200 - يوسف شيحا.jpg
+groundtruth: firstName: يوسف | lastName: شيحا | fatherName: داود | birthYear: 1895 | deathDay: 29 | deathMonth: 12 | deathYear: 1924 | epitaph: (جعلت الله رجائي وفي يميني فلا أخيب) قبر المرحوم يوسف داود شيحا ولد ١٨٩٥ سنة وتوفي في ٢٩ كانون الأول ١٩٢٤ سنة | symbols: Cross | personalMemories: (I have made God my hope, and at my right hand, so I shall not be disappointed)” Grave of the deceased Youssef Daoud Sheeha Born in the year 1895 And passed away on December 29 In the year 1924
+
+image: arabic gravestones extra/British Haifa (Jaffa Road) Cemetery/19200_2 - يوسف شيحا.jpg
+groundtruth: firstName: يوسف | lastName: شيحا | fatherName: داود | birthYear: 1895 | deathDay: 29 | deathMonth: 12 | deathYear: 1924 | epitaph: (جعلت الله رجائي وفي يميني فلا أخيب) قبر المرحوم يوسف داود شيحا ولد ١٨٩٥ سنة وتوفي في ٢٩ كانون الأول ١٩٢٤ سنة | symbols: Cross | personalMemories: (I have made God my hope, and at my right hand, so I shall not be disappointed)” Grave of the deceased Youssef Daoud Sheeha Born in the year 1895 And passed away on December 29 In the year 1924
+
+image: arabic gravestones extra/British Haifa (Jaffa Road) Cemetery/19200_3 - يوسف شيحا.jpg
+groundtruth: firstName: يوسف | lastName: شيحا | fatherName: داود | birthYear: 1895 | deathDay: 29 | deathMonth: 12 | deathYear: 1924 | epitaph: (جعلت الله رجائي وفي يميني فلا أخيب) قبر المرحوم يوسف داود شيحا ولد ١٨٩٥ سنة وتوفي في ٢٩ كانون الأول ١٩٢٤ سنة | symbols: Cross | personalMemories: (I have made God my hope, and at my right hand, so I shall not be disappointed)” Grave of the deceased Youssef Daoud Sheeha Born in the year 1895 And passed away on December 29 In the year 1924
+
+image: arabic gravestones extra/British Haifa (Jaffa Road) Cemetery/19200_4 - يوسف شيحا.jpg
+groundtruth: firstName: يوسف | lastName: شيحا | fatherName: داود | birthYear: 1895 | deathDay: 29 | deathMonth: 12 | deathYear: 1924 | epitaph: (جعلت الله رجائي وفي يميني فلا أخيب) قبر المرحوم يوسف داود شيحا ولد ١٨٩٥ سنة وتوفي في ٢٩ كانون الأول ١٩٢٤ سنة | symbols: Cross | personalMemories: (I have made God my hope, and at my right hand, so I shall not be disappointed)” Grave of the deceased Youssef Daoud Sheeha Born in the year 1895 And passed away on December 29 In the year 1924
+
+image: arabic gravestones extra/British Haifa (Jaffa Road) Cemetery/19200_5 - يوسف شيحا.jpg
+groundtruth: firstName: يوسف | lastName: شيحا | fatherName: داود | birthYear: 1895 | deathDay: 29 | deathMonth: 12 | deathYear: 1924 | epitaph: (جعلت الله رجائي وفي يميني فلا أخيب) قبر المرحوم يوسف داود شيحا ولد ١٨٩٥ سنة وتوفي في ٢٩ كانون الأول ١٩٢٤ سنة | symbols: Cross | personalMemories: (I have made God my hope, and at my right hand, so I shall not be disappointed)” Grave of the deceased Youssef Daoud Sheeha Born in the year 1895 And passed away on December 29 In the year 1924
+
+image: arabic gravestones extra/British Haifa (Jaffa Road) Cemetery/19200_6 - يوسف شيحا.jpg
+groundtruth: firstName: يوسف | lastName: شيحا | fatherName: داود | birthYear: 1895 | deathDay: 29 | deathMonth: 12 | deathYear: 1924 | epitaph: (جعلت الله رجائي وفي يميني فلا أخيب) قبر المرحوم يوسف داود شيحا ولد ١٨٩٥ سنة وتوفي في ٢٩ كانون الأول ١٩٢٤ سنة | symbols: Cross | personalMemories: (I have made God my hope, and at my right hand, so I shall not be disappointed)” Grave of the deceased Youssef Daoud Sheeha Born in the year 1895 And passed away on December 29 In the year 1924
+
+image: arabic gravestones extra/British Haifa (Jaffa Road) Cemetery/19223.jpg
+groundtruth: birthDay: 25 | birthMonth: 4 | deathDay: 3 | deathMonth: 12 | epitaph: طوبى للأموات الذين يموتون في الرب

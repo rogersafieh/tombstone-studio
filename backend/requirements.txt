@@ -1,0 +1,15 @@
+# Runtime
+fastapi==0.165.0
+uvicorn[standard]==0.54.0
+pydantic==2.14.4
+pillow==13.0.0
+pillow-heif==1.9.0
+opencv-python-headless==5.1.0.95
+numpy==2.5.5
+# Official Google Gen AI SDK: used only by the administrator-started bulk transcription with Gemini
+google-genai==3.6.1
+# Time zone database (Windows has none): Gemini daily quotas reset at midnight Pacific time
+tzdata==2026.6
+# Tests
+pytest==9.2.0
+httpx==0.28.1

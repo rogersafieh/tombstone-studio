@@ -1,0 +1,46 @@
+{
+  "provider": "qwen3_5_4b_local",
+  "display_name": "Qwen3.5-4B (local, llama.cpp, 4-bit)",
+  "model": {
+    "name": "Qwen/Qwen3.5-4B",
+    "license": "Apache-2.0",
+    "quantization": "Q4_K_M (4-bit k-quant) language model + BF16 vision projector",
+    "gguf_repo": "ggml-org/Qwen3.5-4B-GGUF",
+    "gguf_commit": "8d43d974efc48399cb58957ad49c8b26bf5a109c"
+  },
+  "engine": {
+    "name": "llama.cpp (llama-server, CPU build)",
+    "version": "b12776",
+    "dir": "engines/llama.cpp-b12776",
+    "executable": "llama-server.exe"
+  },
+  "files": [
+    {
+      "role": "engine_zip",
+      "name": "llama-b12776-bin-win-cpu-x64.zip",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/download/b12776/llama-b12776-bin-win-cpu-x64.zip",
+      "size": 25300000,
+      "size_exact": false,
+      "sha256": "bba23437a597b7b346acb87dbac2e5452c7b188cec67ca6315bec513a067ace8",
+      "dest": "engines/downloads"
+    },
+    {
+      "role": "model",
+      "name": "Qwen3.5-4B-Q4_K_M.gguf",
+      "url": "https://huggingface.co/ggml-org/Qwen3.5-4B-GGUF/resolve/8d43d974efc48399cb58957ad49c8b26bf5a109c/Qwen3.5-4B-Q4_K_M.gguf",
+      "size": 3032091584,
+      "size_exact": true,
+      "sha256": "217002fa8008ef4fc6d548353a3aebef055a96e6ff8e0e2c0953ef8254a89c14",
+      "dest": "models/qwen3.5-4b"
+    },
+    {
+      "role": "mmproj",
+      "name": "mmproj-Qwen3.5-4B-BF16.gguf",
+      "url": "https://huggingface.co/ggml-org/Qwen3.5-4B-GGUF/resolve/8d43d974efc48399cb58957ad49c8b26bf5a109c/mmproj-Qwen3.5-4B-BF16.gguf",
+      "size": 675569120,
+      "size_exact": true,
+      "sha256": "aebc8a348f0be53d0eb7efc28fd2a42aa224c800a6c83fc9d42d5b96c7fa47c0",
+      "dest": "models/qwen3.5-4b"
+    }
+  ]
+}

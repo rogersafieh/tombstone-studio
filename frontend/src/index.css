@@ -1,0 +1,69 @@
+@import "@fontsource/inter/400.css";
+@import "@fontsource/inter/500.css";
+@import "@fontsource/inter/600.css";
+@import "@fontsource/noto-naskh-arabic/400.css";
+@import "@fontsource/noto-naskh-arabic/600.css";
+@import "@fontsource/noto-sans-hebrew/400.css";
+@import "@fontsource/noto-sans-hebrew/600.css";
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, "Segoe UI", sans-serif;
+  /* One stack for Arabic, Hebrew and mixed text: each glyph falls back to the font that has it. */
+  --font-arabic: "Noto Naskh Arabic", "Noto Sans Hebrew", "Traditional Arabic", "Segoe UI", serif;
+
+  --color-ink-950: #0b0d10;
+  --color-ink-900: #111418;
+  --color-ink-850: #161a1f;
+  --color-ink-800: #1c2127;
+  --color-ink-700: #2a3139;
+  --color-ink-600: #3a434d;
+  --color-ink-500: #5b6672;
+  --color-ink-400: #8590a0;
+  --color-ink-300: #aab4c1;
+  --color-ink-200: #cdd4dd;
+  --color-ink-100: #e7ebf0;
+
+  --color-accent-300: #6ee7b7;
+  --color-accent-400: #34d399;
+  --color-accent-500: #10b981;
+  --color-accent-600: #059669;
+}
+
+html,
+body,
+#root {
+  height: 100%;
+}
+
+body {
+  background: var(--color-ink-950);
+  color-scheme: dark;
+}
+
+.arabic {
+  font-family: var(--font-arabic);
+  line-height: 1.9;
+  font-feature-settings: "kern", "liga", "calt";
+}
+
+/* Thin scrollbars that suit the dark UI */
+* {
+  scrollbar-width: thin;
+  scrollbar-color: var(--color-ink-700) transparent;
+}
+
+.checkerboard {
+  background-color: var(--color-ink-950);
+  background-image:
+    linear-gradient(45deg, #0f1215 25%, transparent 25%),
+    linear-gradient(-45deg, #0f1215 25%, transparent 25%),
+    linear-gradient(45deg, transparent 75%, #0f1215 75%),
+    linear-gradient(-45deg, transparent 75%, #0f1215 75%);
+  background-size: 24px 24px;
+  background-position: 0 0, 0 12px, 12px -12px, -12px 0;
+}
+
+input[type="range"] {
+  accent-color: var(--color-accent-500);
+}
